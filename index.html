@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meus estudos</title>
-<meta name="claude:search" content="Índice pessoal de estudos que reúne num lugar só as páginas de revisão, os slides e as pastas de anotações, separados por área: estudos culturais (filosofia, antropologia, artes, literatura), religião, psicologia e línguas. Cada área é um bloco colorido com os materiais e um link para abrir cada um. Tem uma busca para filtrar. Parece a estante de uma biblioteca, ou um portal de cursos.">
+<meta name="claude:search" content="Índice pessoal de estudos que reúne num lugar só as páginas de revisão, os slides e as pastas de anotações, separados em cinco grandes áreas (filosofia; a pessoa; literatura e artes; religião; estudo e comunicação), cada uma com subáreas. Cada área é um bloco colorido com os materiais e um link para abrir cada um. Tem uma busca para filtrar. Parece a estante de uma biblioteca, ou um portal de cursos.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#16110e);--ink:light-dark(#1b1512,#f3ece6);--soft:light-dark(#5d5049,#bcaea4);--line:light-dark(#e8ddd5,#3a2e27);--card:light-dark(#fff,#1f1814)}
@@ -57,25 +57,66 @@ footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
 <script>
 {
 const groups=[
- {t:'Estudos culturais',d:'Filosofia, antropologia, artes e literatura.',areas:[
-  {id:'filosofia',t:'Filosofia',c:'#1f4fa0',items:[
-    ['A Política · Aristóteles','Revisão: a linha do argumento do Livro I','filosofia/politica/',1],
+ {t:'Filosofia',d:'Os clássicos e o pensamento contemporâneo.',areas:[
+  {id:'aristoteles',t:'Aristóteles',c:'#1f4fa0',items:[
+    ['A Política · Aristóteles','Revisão: a linha do argumento do Livro I','filosofia/politica/'],
     ['A Política · slides da aula','Anotações completas e mapa mental de ramos','filosofia/politica/aula/'],
-    ['A jornada dos escritos de Aristóteles','De Cálcis a São Tomás, em oito paradas','filosofia/jornada/',1]]},
+    ['A jornada dos escritos de Aristóteles','De Cálcis a São Tomás, em oito paradas','filosofia/jornada/']]},
+  {id:'contemporanea',t:'Pensamento contemporâneo',c:'#2d6bb5',items:[
+    ['A Rebelião das Massas','Ortega y Gasset · destaques','filosofia/rebeliao-das-massas/',1],
+    ['História das Ideias Contemporâneas','Mariano Fazio · destaques','filosofia/ideias-contemporaneas/',1]]}]},
+ {t:'A pessoa',d:'Antropologia e psicologia: quem é o homem e o que acontece com ele.',areas:[
   {id:'antropologia',t:'Antropologia',c:'#5f6f2e',items:[
-    ['A Personalidade Humana em Três Pessoas','Diego Reis · personagem, crítico e roteirista','antropologia/personalidade/',1],
-    ['Mapa do Mundo Pessoal','Julián Marías · capítulo 9','antropologia/mapa-pessoal/',1]]},
-  {id:'artes',t:'Artes',c:'#c4572b',items:[
-    ['História da Arte','Curso Bruna Sahão + Gombrich · módulos 2 a 4','arte/',1]]},
-  {id:'literatura',t:'Literatura',c:'#a07a1c',items:[
-    ['Memórias do Subsolo','Dostoiévski · anotações da parte 1','literatura/memorias/',1]]}]},
- {t:'Religião',areas:[
-  {id:'religiao',t:'Catecismo',c:'#8e2c2c',items:[
-    ['Catecismo · Diego Reis','Revisão das aulas 1 a 3','religiao/catecismo/',1]]}]},
- {t:'Psicologia',areas:[
+    ['A Personalidade Humana em Três Pessoas','Diego Reis · personagem, crítico e roteirista','antropologia/personalidade/'],
+    ['Mapa do Mundo Pessoal','Julián Marías · os 3 níveis, o capítulo 9 e destaques','antropologia/mapa-pessoal/'],
+    ['Julián Marías em palestras','Masas y minorías · La Madurez','antropologia/julian-marias/',1],
+    ['Reeducação dos sentidos','Rafa Ruiz · e uma nota sobre IA','antropologia/sentidos/',1]]},
   {id:'psicologia',t:'Psicologia',c:'#3f6482',items:[
-    ['Depressão é descompressão','Diego Reis · revisão','psicologia/depressao/',1],
-    ['TOC e Procrastinação','Diego Reis · revisão da aula 69','psicologia/toc/',1]]}]}
+    ['Depressão é descompressão','Diego Reis · revisão','psicologia/depressao/'],
+    ['TOC e Procrastinação','Diego Reis · revisão da aula 69','psicologia/toc/']]}]},
+ {t:'Literatura e artes',d:'Romances, teatro, poesia, artes visuais e cinema.',areas:[
+  {id:'romances',t:'Romances e teatro',c:'#a07a1c',items:[
+    ['Os Noivos','Manzoni · a Providência e destaques','literatura/os-noivos/',1],
+    ['Dom Quixote','Cervantes · a pobreza e 44 destaques','literatura/dom-quixote/',1],
+    ['Crime e Castigo','Dostoiévski · destaques','literatura/crime-e-castigo/',1],
+    ['Memórias do Subsolo','Dostoiévski · homem de ação × homem do subsolo','literatura/memorias/'],
+    ['A Morte de Ivan Ilitch','Tolstói · olhar a vida a partir da morte','literatura/ivan-ilitch/',1],
+    ['Macbeth','Shakespeare · o peso da consciência','literatura/macbeth/',1],
+    ['Madame Bovary','Flaubert · um destaque','literatura/madame-bovary/',1],
+    ['O Pequeno Príncipe','Saint-Exupéry · cativar, criar laços','literatura/pequeno-principe/',1],
+    ['O Rinoceronte','Ionesco · um destaque','literatura/rinoceronte/',1],
+    ['O Apanhador no Campo de Centeio','Salinger · um destaque','literatura/apanhador/',1],
+    ['Vá aonde seu coração mandar','Susanna Tamaro · trechos marcados','literatura/va-aonde/',1]]},
+  {id:'poesia',t:'Poesia e leituras',c:'#8a6a1a',items:[
+    ['Poemas','Os poemas guardados','literatura/poemas/',1],
+    ['Lista de leitura','Os 100 livros do Monir Nasser','literatura/lista-de-leitura/',1]]},
+  {id:'artes',t:'Artes visuais',c:'#c4572b',items:[
+    ['História da Arte','Curso Bruna Sahão + Gombrich · módulos 2 a 4','arte/']]},
+  {id:'cinema',t:'Cinema',c:'#4b4f7a',items:[
+    ['Intocáveis','2011 · amizade','cinema/intocaveis/',1]]}]},
+ {t:'Religião',d:'Doutrina, vida espiritual e Igreja.',areas:[
+  {id:'doutrina',t:'Doutrina e catecismo',c:'#8e2c2c',items:[
+    ['Catecismo · Diego Reis','Revisão das aulas 1 a 3','religiao/catecismo/'],
+    ['Catecismo da Igreja Católica','O livro · um destaque','religiao/catecismo-igreja/',1],
+    ['A Fé Explicada','Leo J. Trese · um destaque','religiao/fe-explicada/',1],
+    ['Sinais de Vida','Costumes católicos · destaques','religiao/sinais-de-vida/',1]]},
+  {id:'vida-espiritual',t:'Vida espiritual',c:'#a3413a',items:[
+    ['Círculos','Missa, oração, virtudes, apostolado','religiao/circulos/',1],
+    ['Virtudes e vida espiritual','Henrique Elfes, Victor Salles, Pe Marcelo','religiao/virtudes/',1],
+    ['A Conquista das Virtudes','Destaques','religiao/conquista-das-virtudes/',1],
+    ['Via Sacra','São Josemaria · destaques','religiao/via-sacra/',1],
+    ['Recordando Álvaro del Portillo','Destaques','religiao/alvaro-del-portillo/',1],
+    ['Frases para refletir','Evangelho, santos e autores','religiao/frases/',1]]},
+  {id:'igreja',t:'Igreja e liturgia',c:'#6e2323',items:[
+    ['Música sacra e liturgia','Mons. Marcos Pavan · Capela Sistina','religiao/musica-sacra/',1],
+    ['Magnifica Humanitas','Leão XIV · guia dos números marcados','religiao/magnifica-humanitas/',1]]}]},
+ {t:'Estudo e comunicação',d:'Como estudar, como comunicar e os destaques dos livros por tema.',areas:[
+  {id:'temas',t:'Destaques por tema',c:'#6b4e8a',items:[
+    ['Destaques por tema','Pobreza, vaidade, Cristo e mais 15 temas','temas/',1]]},
+  {id:'organizacao',t:'Como estudar',c:'#5a4a40',items:[
+    ['Como estudar','Três vídeos','organizacao/como-estudar/',1]]},
+  {id:'comunicacao',t:'Comunicação',c:'#2f6f68',items:[
+    ['Comunicação e opinião pública','Apostolado da Opinião Pública · aulas Roberto Zanin','comunicacao/opiniao-publica/',1]]}]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const all=groups.flatMap(g=>g.areas);

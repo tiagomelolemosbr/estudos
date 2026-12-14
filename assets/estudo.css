@@ -81,3 +81,5 @@ ul.pts ul{margin:6px 0 0;padding-left:18px}
 footer{font-size:14px;color:var(--soft)}
 @media(max-width:760px){.hero .wrap,.cols,.cols.three{grid-template-columns:minmax(0,1fr)}.big{display:none}.step{padding-right:0;padding-bottom:34px}.step::after{content:"↓";right:auto;left:50%;top:auto;bottom:2px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.quotes .nota{display:block;margin-top:10px;font:600 15px/1.4 Figtree,sans-serif;color:var(--accT)}
+.quotes cite a{color:inherit}
