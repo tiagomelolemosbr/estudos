@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR" style="--acc:#1f4fa0;--acc2:light-dark(#e6edf8,#18233a);--accT:light-dark(#1f4fa0,#9db8ea)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Política · revisão</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/estudo.css">
+</head>
+<body>
+<script>
+const P={
+title:'A Política · revisão',area:'Filosofia',h1:'A Política',big:'Πολιτικά',
+intro:'Revisão da aula M111 sobre A Política, de Aristóteles: o contexto grego, o que ele pensa e a linha do argumento do Livro I.',
+meta:'Aula de José Monir Nasser (Biblioteca do Peregrino). Texto das suas anotações; o que veio de fora está marcado.',
+prog:['Introdução','Física e metafísica','Platão × Aristóteles','A obra','Livro I'],
+map:{nav:'Linha do argumento',title:'A linha do argumento do Livro I',key:'Os passos em que o argumento é exposto. Cada frase é das anotações.',
+ steps:[
+  ['De onde ele parte?','A natureza produz o melhor','Aristóteles parte de uma conclusão axiomática de que a natureza produz o melhor.','#livro-1'],
+  ['O que significa?','Animal político','O homem é um animal cívico, que significa que ele só pode viver em sociedade.','#livro-1'],
+  ['Por que não poderia ser diferente?','Família → aldeia → cidade','A sociedade também está nos desígnios da natureza.','#livro-1'],
+  ['Por que outras ideias não fazem sentido?','O rei filósofo não existe','A autoridade do filósofo é aceita livremente; a do rei é imposta.','#livro-1'],
+  ['Por que a família é importante?','A ideia nuclear','A família é uma esfera judiciária própria e que não está ao alcance do Estado.','#livro-1'],
+  ['E a hierarquia?','Hierarquia natural','Para se ter uma viabilidade na vida humana, deve-se ter uma hierarquia natural.','#livro-1'],
+  ['Aonde isso leva?','Viver bem','O livro é para ajudar-nos a viver melhor em sociedade.','#livro-1']],
+ turns:['Mitos e histórias heroicas criaram padrões ideais, os modelos heroicos.','Quando o impulso homérico arrefece, o teatro assume esse papel.','O teatro cívico não se sustenta e é rapidamente substituído pela filosofia.']},
+mods:[
+{id:'introducao',n:'Introdução',t:'O mundo grego antes de Aristóteles',nav:'Introdução',
+ lead:'Política é uma narrativa do modo de organizar a polis (cidade). Política pra ele não tem sentido partidário.',
+ periods:[
+ {t:'Política e a polis',cols:[
+  {h:'Panorama',items:['Homem como animal político é um homem que vive em sociedade.','Não havia unidade política total: a unidade eram as cidades.','O que as unia era a cultura helênica, com o imaginário da Ilíada e da Odisseia.','A noção fundamental que mobiliza o grego é a Arete (virtude).']},
+  {h:'Ideias-chave',items:[
+   ['A tese contrária é a do Contrato Social de Rousseau.','O homem nasce bom e a sociedade é que o corrompe. Não pode ser levada como uma tese filosófica, porque não tem demonstração.'],
+   ['Aristóteles sempre parte de uma comunidade culturalmente homogênea.','Com o mesmo imaginário.'],
+   ['A mitologia é um conjunto de chaves para compreender a vida.','Conta uma história pela qual você entende a vida. Mito de Procrusto: não se deve tentar igualar as pessoas artificialmente.']]}]},
+ {t:'Mitos → teatro → filosofia',when:'três momentos',cols:[
+  {h:'Panorama',items:[
+   'Período mítico ou heroico (cerca de 800 a.C., antes de Aristóteles). Ilíada e Odisseia (800 a.C.).',
+   'Guerras Médicas: gregos × persas. A vitória dos gregos sobre os persas encerra o período mítico e começa a Grécia clássica.',
+   '404 a.C.: Atenas perde a Guerra do Peloponeso. Sócrates morre em 399 a.C., julgado por impiedade e por corromper os jovens.']},
+  {h:'Por que cada momento',items:[
+   ['Mitos.','Paideia: educa-se construindo um imaginário dos melhores → Aquiles.'],
+   ['Teatro.','Os mitos formaram o imaginário, por isso a tragédia (Ésquilo, Sófocles e Eurípides) era tão bem compreendida. Educava para a vida na polis: transformar políticos em estadistas.'],
+   ['Filosofia.','Sua capacidade de sacrificar a vida pela opinião pessoal, frente à opinião da cidade, foi exatamente o nascimento da filosofia.'],
+   ['Princípio básico da filosofia.','Um homem pode ter opinião própria, independente da opinião dos outros.'],
+   ['Método maiêutico.','Parir em nós a resposta, levando o aluno a dizê-la por conta própria. O nome vem da mãe de Sócrates, que era parteira.']]}]},
+ {t:'Vida de Aristóteles',when:'384 a.C. a 322 a.C.',cols:[
+  {h:'Panorama',items:['384 a.C., nasceu em Estagira; discípulo de Platão.','Aristóteles foi aluno de Platão por 20 anos, de 367 a 347 a.C.','Foi professor de Alexandre, o Grande.','Aristóteles ensinou por 12 anos no Liceu.','323 a.C.: morre Alexandre; Aristóteles vai embora de Atenas para não morrer como Sócrates.']},
+  {h:'As duas escolas',items:[
+   ['Academia (Platão).','Platão dava a aula e, em volta dele, ficavam os alunos graduados, que dialogavam com o mestre. Atrás ficavam os alunos menos maduros. Ainda havia uma cortina, atrás da qual ficavam alunos que apenas ouviam a aula.'],
+   ['Liceu (Aristóteles).','Escola peripatética, pelo hábito de ensinar caminhando. De manhã, aula para os alunos registrados, sem perguntas e interrupções. À tarde, aula dialética: qualquer um podia entrar, fazer perguntas e conversar com ele.'],
+   ['Biblioteca, zoológico e pesquisa.','Montava grupos de trabalho para catalogar, por exemplo, as aves. Aristóteles criou toda a conceituação de pesquisa científica que temos hoje.']]}]}
+ ]},
+{id:'metafisica',n:'Filosofia',t:'Física e metafísica',nav:'Física × metafísica',
+ lead:'Física, no grego antigo, era todo o conjunto das ciências naturais.',
+ periods:[
+ {cols:[
+  {h:'Os conceitos',items:[
+   ['Tudo que muda é físico.','O que caracteriza o mundo físico é a mutação.'],
+   ['O que não muda não está neste mundo (físico), portanto é metafísico.','Para existirem coisas que mudam, precisa haver coisas que não mudam; senão não saberíamos que as outras mudam.'],
+   ['Tudo que existe no mundo físico é finito, porém indefinido.','Exemplo: os grãos de areia da Terra são finitos, mas indefinidos, pois não é possível contá-los.'],
+   ['Infinito é o que não tem limites; por isso só pode ser Deus.','Deus não é a somatória de coisas finitas. Só de poder definir algo, limitando-o, já se vê que é finito.'],
+   ['Só pode existir aquilo que tem potência de existir.','Regra metafísica permanente e sem exceção. Exemplo: não existem cavalos alados porque não há potência de voo na essência dos cavalos.']]},
+  {h:'Parmênides × Heráclito',items:[
+   ['Parmênides: tudo é a mesma coisa e nada muda.','Se contradiz, porque só pode argumentar isso quem sabe que existe mudança.'],
+   ['Heráclito: tudo muda o tempo todo.','Se tudo muda, a própria afirmação de que tudo muda vai mudar uma hora.'],
+   ['O correto é a noção de que as coisas têm uma estabilidade e também aspectos mutáveis.','No fundo, mesmo quando mudamos, permanecemos a mesma coisa. Exemplo: sou o mesmo de quando tinha 7 anos.'],
+   ['Tudo é relativo segue a mesma lógica.','Tem de haver algo que não é relativo, porque só sei que algo é relativo por contraste com algo que não é: o absoluto.']]}],
+  mais:[['Potência e ato. ','Potência é a capacidade de vir a ser; ato é a potência realizada. A semente é árvore em potência; a árvore crescida é a árvore em ato. É com esse par que Aristóteles explica a mudança sem cair nem em Parmênides nem em Heráclito: algo permanece (o que a coisa é) enquanto algo muda (o que ela realiza).']]}
+ ]},
+{id:'platao-aristoteles',n:'Filosofia',t:'Platão e Aristóteles',nav:'Platão × Aristóteles',
+ lead:'Há uma tendência de se ver Platão e Aristóteles como contrapostos. Mas na verdade eles não são contrapostos: eles fazem uma espécie de par perfeito.',
+ periods:[
+ {cols:[
+  {h:'Platão',items:[
+   ['Existem verdades imutáveis, e na nossa realidade vemos apenas sombras delas.','Platão cria a ideia de que o mundo é um conjunto de tentativas, manifestações imperfeitas de coisas permanentes e eternas: o mundo das ideias e das formas.'],
+   ['Mito da caverna.','Moramos numa caverna e só vemos sombras do que é o mundo real. A missão do filósofo seria tirar das pessoas o véu que esconde a verdadeira aparência das coisas.'],
+   ['Muito próximo do Cristianismo.','Platão serviu muito para o adensamento filosófico do Cristianismo.']]},
+  {h:'Aristóteles',items:[
+   ['Parte das coisas reais e tenta compreendê-las como a única realidade efetiva.','Por isso é o fundador de todas as ciências (nas fontes: da lógica e da biologia; “todas” é exagero).'],
+   ['Substância.','Existe algo que existe por si, sem depender de nada mais: a substância, o conjunto de forma e conteúdo (nas fontes: forma e matéria).'],
+   ['Acidentes.','Uma substância pode ter vários acidentes, características que podem ser percebidas nela.'],
+   ['Categorias.','Quantidade, qualidade, relação, ação, paixão, lugar, tempo, posição, hábito. Ele tenta sistematizar analiticamente tudo que se possa dizer de uma coisa.']]}]},
+ {t:'O debate dos universais',cols:[
+  {h:'A questão',items:[
+   'A questão se a cachorridade existe ou não… de onde provêm todos os cachorros.',
+   ['Platão.','Os cachorros concretos são cópias imperfeitas que participam da Forma (nas fontes).'],
+   ['Aristóteles.','O universal é real, mas só existe dentro dos cachorros concretos (nas fontes). O processo de abstrair o universal a partir das substâncias é indução (epagōgē).']]},
+  {h:'Por que são um par',items:[
+   ['As coisas, ao mesmo tempo que mudam, permanecem como são.','E ao mesmo tempo em que as coisas existem concretamente em si, elas também existem em termos de espécie.'],
+   ['Há uma imanência e uma transcendência, ao mesmo tempo, em todas as coisas.','É a tensão de pertencer a uma espécie e ser um indivíduo.'],
+   ['Dedução e indução.','Dedução: do universal para o particular. Indução: vendo os indivíduos, você chega numa conclusão. Basta fazer uma boa indução para você gerar uma dedução.']]}],
+  quotes:[['“Platão acha que tudo aquilo que é lógico tem de funcionar. Aristóteles acha que tudo aquilo que está funcionando deve ter alguma coisa de lógico.”','O professor, na aula']]}
+ ]},
+{id:'obra',n:'Filosofia',t:'A obra e o método',nav:'A obra',
+ lead:'As obras de Aristóteles são sempre anotações de aula, com todos os defeitos que isso pode carregar. Por isso as obras de Aristóteles parecem mal cuidadas; isso contrasta com Platão, em que tudo é perfeito.',
+ periods:[
+ {cols:[
+  {h:'Tipos de escrito',items:[['Exotéricos.','Para o público. Foram perdidos quase totalmente.'],['Acroamáticos, ou esotéricos.','Para alunos: para ser ouvida e não debatida. Foi o que sobrou.']]},
+  {h:'Tipos de conhecimento',items:[
+   ['Teoréticos.','Saber uma coisa por ela própria.'],
+   ['Práticos.','A Política é um livro prático, no sentido de que ele foi escrito para que a cidade fosse melhor governada.'],
+   ['Poéticos.','Os que buscam saber para fazer coisas.'],
+   ['Lógica.','Não é um tipo de conhecimento, é um instrumento para você obter o conhecimento dos outros 3 tipos.']]}]},
+ {t:'Método',cols:[{h:'Como ele trabalha',items:[
+   ['Status quaestionis: o estado da questão.','Aristóteles faz referências aos antecessores para discutir os assuntos que quer discutir. Para escrever A Política, Aristóteles estudou 158 constituições.'],
+   ['Disputatio (escolástica).','Ninguém podia falar antes de repetir tudo o que o outro disse, tentando ver se ele tinha alguma razão.']]}],
+  extra:'A história de como os escritos chegaram até nós está numa página à parte: <a href="../jornada/">A jornada dos escritos de Aristóteles</a>.'}
+ ]},
+{id:'livro-1',n:'Livro I',t:'O homem como animal político',nav:'Livro I',
+ lead:'O texto abre com a célebre afirmação de que “o homem é, por natureza, um animal político”, ou seja, um animal cuja perfeição só se realiza em comunidade, na polis.',
+ periods:[
+ {t:'1 · De onde ele parte?',cols:[{h:'Nas anotações',items:[
+   'Aristóteles parte de uma conclusão axiomática de que a natureza produz o melhor.',
+   ['Uma pessoa que age mal não está agindo normalmente.','Isso é um acidente, porque a natureza humana deseja o bem; os homens fazem tudo procurando o bem.'],
+   ['Ideia dos motores.','Tudo é empurrado por alguma coisa, a não ser o motor primeiro, Deus.']]}],
+  mais:[['Axioma. ','Um ponto de partida que não se prova, porque toda prova precisa começar de algum lugar. A Política abre assim: toda comunidade existe em vista de algum bem.'],['Teleologia. ','Cada coisa tem um fim (telos) inscrito na sua natureza e se desenvolve em direção a ele, como a bolota vira carvalho. “A natureza nada faz em vão.”']]},
+ {t:'2 · O homem é um animal político: o que isso significa?',cols:[{h:'Nas anotações',items:[
+   'O homem é um animal cívico, que significa que ele só pode viver em sociedade.',
+   ['Para Aristóteles não é possível haver vida humana fora da sociedade, a menos que você seja Deus ou uma fera.','Sem a cidade, o ser humano é ou um ser inferior (um bárbaro, um animal) ou um ser superior (um deus).'],
+   ['Os animais são capazes de expressar sensações, mas não de exprimir palavras.','E toda a sociedade doméstica e civil depende de poder conversar e entender as coisas.']]}],
+  mais:[['Voz e palavra. ','A voz (phōnē) comunica o que se sente agora: dor, prazer. A palavra (logos) permite dizer o que é útil ou nocivo, justo ou injusto. Por isso só o ser humano forma uma comunidade política.']]},
+ {t:'3 · Por que não poderia ser diferente?',cols:[
+  {h:'A sequência natural',items:['Aristóteles diz que a família é a coisa mais natural e espontânea que possa existir.','De várias famílias nasce a aldeia… A aldeia é tão natural como a família.','A reunião de várias aldeias forma a cidade.']},
+  {h:'Por isso',items:[
+   ['Frase fundamental para entender o livro: a sociedade também está nos desígnios da natureza.','Não é possível a humanidade viver sem uma vida coletiva.'],
+   ['O Estado para Aristóteles não é negativo, é algo natural e necessário.','Ele tem uma visão muito positiva sobre a polis, a cidade: é uma coisa natural para a natureza humana.'],
+   ['Sequência cronológica × ontológica.','Cronológica: a família vem antes do Estado (na linha do tempo). Ontológica: o Estado vem antes da família (é mais importante).']]}],
+  quotes:[['“Na ordem da natureza, o Estado se coloca antes da família e antes de cada indivíduo, pois que o todo deve, forçosamente, ser colocado antes da parte.”','A Política, Livro I']]},
+ {t:'4 · Por que não faz sentido defender outras ideias sem entender isso?',cols:[{h:'Nas anotações',items:[
+   ['Há uma falsidade fundamental quando as pessoas não se voltam para o sentido do fato.','Ele nos manda ir para o coração das coisas sempre.'],
+   ['Para ele, o rei filósofo não tem como existir.','A autoridade do filósofo só vale se for aceita em liberdade; a do rei é imposta pela lei e, no fim, pela violência. Na mesma pessoa, você nunca sabe se obedece por respeito ou por medo.'],
+   'Em nenhum momento Aristóteles se permite cogitar as barbaridades que temos hoje: essas coisas idealizadas.']}],
+  mais:[['Prudência e sabedoria. ','Governar exige prudência (phronesis), decidir bem em casos concretos, que é diferente da sabedoria teórica (sophia). Aristóteles faz essa distinção na Ética a Nicômaco VI, e na Política III.15–16 defende que governe a lei, “razão sem paixão”.']]},
+ {t:'5 · Por que a família é importante?',cols:[{h:'Nas anotações',items:[
+   ['A ideia nuclear da sociedade humana, para Aristóteles, é a família.','Onde existe uma relação de autoridade que não se pode deixar de ter. Os pais não são amigos do filho: a relação é de pais e filhos.'],
+   ['A família é uma esfera judiciária própria e que não está ao alcance do Estado.','Quando você coloca o Estado dentro da família, você só estatiza mais a família.'],
+   'Por isso, toda a tentativa de mudar as coisas como são começa pela destruição da família.']}],
+  mais:[['O que é de todos não é cuidado por ninguém. ','É a resposta de Aristóteles (Política II.3) à proposta de Platão de mulheres e filhos em comum: cada cidadão teria mil filhos, e nenhum seria de fato seu.']]},
+ {t:'6 · E a hierarquia?',cols:[{h:'Nas anotações',items:[
+   'Ele diz que, para se ter uma viabilidade na vida humana, deve-se ter uma hierarquia natural.',
+   ['A primeira coisa que Aristóteles critica é o fato de os bárbaros tratarem as mulheres como escravo.','(Nas fontes: ele usa isso para sustentar que cabe aos gregos governar os bárbaros.)'],
+   ['O conceito de escravo para Aristóteles é o de instrumento.','Como uma entidade auxiliar da família, de apoio econômico. Ele sempre fala de escravo como vocação de escravo (nas fontes: é a tese do escravo por natureza).'],
+   'Nenhuma casta é moralmente superior (nas fontes: a igualdade moral de todos não é ideia dele).']}]},
+ {t:'7 · Aonde isso leva?',cols:[{h:'Nas anotações',items:['Alcançar o bem que é viver o melhor possível só é possível na vida social.','O livro é para ajudar-nos a viver melhor em sociedade.']}],
+  quotes:[['“A justiça é a base da sociedade. Chama-se julgamento a aplicação do que é justo.”','A Política, Livro I'],['“Todas as coisas se definem pelas suas funções e, desde o momento em que elas percam seus característicos, já não se poderá dizer que sejam as mesmas.”','A Política, Livro I']],
+  mais:[['Viver bem. ','É a eudaimonia, traduzida como felicidade, mas no sentido de florescer: realizar plenamente o que se é. Como as virtudes só se desenvolvem convivendo com outros, a vida plena só existe dentro de uma comunidade.']]}
+ ]},
+{id:'fora',n:'Fora da estrada',t:'Assuntos paralelos',nav:'Fora da estrada',
+ periods:[{cols:[
+  {h:'Na aula',items:[
+   ['Criatividade.','Ela vem muito de correlacionar coisas incorrelacionáveis, como no humor e nas piadas.'],
+   ['Dilemas morais.','O animal não tem dilemas morais: sempre faz o que faz. O ser humano é o ser que não sabe o que fazer.'],
+   ['Política e imaginário.','Éric Weil: em política, o único ponto de vista legítimo é o do governante. Brasil: sem imaginário coletivo robusto; o que temos é o sensorial (o carnaval).'],
+   ['Wittgenstein.','Não existe problema filosófico, o que existe é pergunta mal feita. O professor discorda, mas boa parte do que chamamos de problemas da vida são confusões na estruturação do pensamento.']]},
+  {h:'Indicações de leitura',items:['Para ler o teatro grego: traduções de Mário da Gama Kury, Editora Zahar.','Estudar Filosofia: estudar Boécio e depois Platão e Aristóteles.','Quando for estudar algo: levantar as possíveis edições (isso é bem aristotélico).','A melhor edição de A Política é a de 1985, traduzida direto do grego por Mário da Gama Kury.']}]}]},
+{id:'materiais',n:'Materiais',t:'Para ir mais fundo',nav:'Materiais',
+ links:[['Slides da aula','As anotações completas, slide a slide, com o mapa mental de ramos','aula/'],['A jornada dos escritos','De Cálcis a São Tomás: como a obra chegou até nós','../jornada/']]}
+],
+foot:'Texto comum: as suas anotações da aula, literais e só reorganizadas. Entre parênteses, “nas fontes”: as correções que já estavam nas anotações. <span class="chip">fora da aula</span> marca as explicações acrescentadas, separadas do seu texto.'
+};
+</script>
+<script src="../../assets/estudo.js"></script>
+</body>
+</html>

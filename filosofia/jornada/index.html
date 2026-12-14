@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR" style="--acc:#1f4fa0;--acc2:light-dark(#e6edf8,#18233a);--accT:light-dark(#1f4fa0,#9db8ea)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A jornada dos escritos de Aristóteles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/estudo.css">
+</head>
+<body>
+<script>
+const NA='Na aula',NF='Nas fontes {F}';
+const stop=(id,when,t,aula,fontes)=>({id,when,t,cols:[{h:NA,items:aula},{h:NF,items:fontes}]});
+const P={
+title:'A jornada dos escritos de Aristóteles',area:'Filosofia · A Política, aula M111',h1:'A jornada dos escritos',big:'322 → 1260',
+intro:'De Cálcis, em 322 a.C., até São Tomás de Aquino, no século XIII: como a obra de Aristóteles atravessou quase 1.600 anos.',
+meta:'Em cada parada, “Na aula” é o que o professor contou; “Nas fontes” é o que dizem SEP, Britannica e IEP.',
+map:{nav:'As oito paradas',title:'Oito paradas, de Cálcis a Paris',key:'Toque numa parada para ir até ela.',
+ steps:[
+  ['323–322 a.C.','Atenas → Cálcis','Aristóteles foge e morre.','#p1'],
+  ['322–c. 287 a.C.','Liceu, Atenas','Teofrasto herda os escritos.','#p2'],
+  ['c. 287–100 a.C.','Escépsis','Os livros escondidos num porão.','#p3'],
+  ['c. 100–séc. I a.C.','Atenas → Roma','Sila leva, Andrônico organiza.','#p4'],
+  ['séc. III–VI','Roma e Bizâncio','Comentadores gregos e Boécio.','#p5'],
+  ['séc. IX–XII','Bagdá → Córdoba','Os filósofos árabes.','#p6'],
+  ['séc. XII–XIII','Toledo e Itália','As traduções para o latim.','#p7'],
+  ['séc. XIII','Paris','Alberto Magno e São Tomás.','#p8']]},
+mods:[
+{id:'paradas',n:'A viagem',t:'As oito paradas',nav:'Paradas',periods:[
+ stop('p1','Parada 1 · 323–322 a.C.','Atenas → Cálcis: a fuga e a morte',
+  ['Com a morte de Alexandre (323 a.C.), Atenas se volta contra os macedônios, e Aristóteles, professor de Alexandre, vira alvo.','Acusam-no de impiedade, como a Sócrates: teria feito a Hérmias um poema que só caberia a um deus.','Ele sai para que os atenienses não pequem duas vezes contra a filosofia, e morre em Cálcis, terra da mãe.'],
+  ['Morre em 322 a.C., com cerca de 62 anos, em Cálcis, na ilha de Eubeia.','A acusação pelo hino a Hérmias e a frase sobre não pecar duas vezes vêm de autores antigos, como Diógenes Laércio.','Os tratados que ele usava para ensinar não tinham sido publicados: ficam com a escola.']),
+ stop('p2','Parada 2 · 322–c. 287 a.C.','Liceu: Teofrasto herda os escritos',
+  ['O Liceu passa a ser dirigido por Teofrasto, o discípulo que Aristóteles mais levava em conta.','Teofrasto recebe os escritos do mestre.','“Melhor Teofrasto no Liceu do que o sobrinho de Platão na Academia.”'],
+  ['Teofrasto dirige o Liceu por cerca de 35 anos, até morrer, por volta de 287 a.C.','No testamento, deixa a biblioteca, com os livros de Aristóteles, a Neleu de Escépsis (Diógenes Laércio V.52).','A escola fica com Estratão, mas sem os livros do fundador.']),
+ stop('p3','Parada 3 · c. 287–100 a.C.','Escépsis: os livros escondidos',
+  ['Por circunstâncias “muito mal compreendidas”, os escritos vão parar com um certo Neleu.','Ele os leva para “uma ilha chamada Isquete, na Mísia”, e os esconde numa caverna.','Ali muito se perde: “quanto é que os ratos não comeram”.'],
+  ['Escépsis não é ilha: é uma cidade da Tróade, no noroeste da Ásia Menor, região da Mísia.','Os herdeiros de Neleu, sem formação filosófica, esconderam os livros num porão para os reis de Pérgamo não os levarem para a sua biblioteca (Estrabão XIII.1.54).','A umidade e as traças estragaram parte deles.']),
+ stop('p4','Parada 4 · c. 100–séc. I a.C.','Atenas → Roma: Sila e Andrônico',
+  ['Roma já manda na Grécia. Sila, ditador romano, toma Atenas em 86 a.C. e manda os escritos para Roma.','Lá, Andrônico de Rodes, da escola aristotélica, organiza o que sobreviveu.','É a edição dele que chega à modernidade: o corpus aristotelicum.'],
+  ['Por volta de 100 a.C., Apelicão de Teos compra os livros dos herdeiros e os leva a Atenas, com cópias cheias de erros.','Sila toma Atenas em 86 a.C. e leva a biblioteca de Apelicão para Roma, onde o gramático Tiranião trabalha nela (Plutarco, Sila 26).','Andrônico edita e cataloga os tratados no séc. I a.C.; a data e o tamanho do seu papel são discutidos.']),
+ stop('p5','Parada 5 · séc. III–VI','Roma e Bizâncio: comentadores e Boécio',
+  ['Com os distúrbios do fim do Império Romano, boa parte se perde, mas outra parte é preservada por árabes, bizantinos e gregos.','Por volta dos anos 400–500 aparecem uma tradução e comentários (pelo contexto, deve ser Boécio). {D}','No Ocidente, o aristotelismo fica “congelado”; o platonismo segue vivo, com Plotino e Santo Agostinho.'],
+  ['Comentadores gregos mantêm a obra viva: Alexandre de Afrodísias (c. 200), Porfírio (séc. III), Simplício e Filopono (séc. VI).','Boécio (c. 480–524) traduz e comenta em latim a lógica: até o séc. XII, é quase só isso que o Ocidente latino conhece de Aristóteles.','Em Bizâncio, os manuscritos gregos continuam sendo copiados.']),
+ stop('p6','Parada 6 · séc. IX–XII','Bagdá → Córdoba: os filósofos árabes',
+  ['Com o islamismo, a partir do ano 600, há um ressurgimento intelectual no mundo árabe, e é ali que fica a maior parte da obra preservada.','Avicena (morto em 1037) mistura a sua filosofia com a de Aristóteles: não é um guardião fiel da obra.','Averróis (morto em 1198) é comentarista: transcreve um trecho e comenta.'],
+  ['No séc. IX, em Bagdá, a obra é traduzida do grego, muitas vezes via siríaco, por tradutores como Hunayn ibn Ishaq.','Al-Kindi e al-Farabi, o “segundo mestre”, estudam Aristóteles; Avicena faz uma síntese própria.','Averróis, em Córdoba, comenta quase toda a obra e fica conhecido no Ocidente como “o Comentador”.']),
+ stop('p7','Parada 7 · séc. XII–XIII','Toledo e Itália: as traduções para o latim',
+  ['Os escolásticos começam a receber as obras “pela mão de Avicena” e de outros, “desorganizadíssimas”.','Santo Alberto Magno passa metade da vida selecionando Aristóteles em textos árabes, judaicos, bizantinos e gregos.','A principal fonte dessa compilação são os manuscritos árabes.'],
+  ['No séc. XII, em Toledo, Gerardo de Cremona traduz do árabe; Tiago de Veneza traduz direto do grego.','No séc. XIII, Miguel Escoto traduz os comentários de Averróis.','Guilherme de Moerbeke (c. 1215–1286) traduz ou revisa quase toda a obra a partir do grego.']),
+ stop('p8','Parada 8 · séc. XIII','Paris: Alberto Magno e São Tomás',
+  ['Paris era o centro universitário da Europa. Alberto Magno faz a primeira tentativa de interpretar o cristianismo pelo aristotelismo.','Depois vem São Tomás, cuja obra é a mais representativa dessa mistura de aristotelismo e cristianismo.','O método é a disputatio: ninguém defende a sua tese antes de repetir o argumento do outro.'],
+  ['Em Paris, o ensino da filosofia natural de Aristóteles chega a ser proibido em 1210; em 1255 as obras dele já são exigidas no curso de Artes.','Alberto (c. 1200–1280) foi professor de Tomás em Paris e em Colônia.','Tomás (1225–1274) comenta mais de dez obras de Aristóteles e o chama simplesmente de “o Filósofo”.'])
+]},
+{id:'depois',n:'Fim da viagem',t:'E depois',nav:'E depois',periods:[
+ {t:'E A Política? Um livro que não passou pelos árabes',cols:[{h:'Nas fontes {F}',items:['Pelo que se sabe, A Política nunca foi traduzida para o árabe: Averróis, sem acesso a ela, comentou no lugar A República, de Platão.','Ela chega ao latim por volta de 1260, traduzida direto do grego por Guilherme de Moerbeke.','São Tomás começa a comentá-la, mas para no Livro III; o comentário é completado depois por Pedro de Alvérnia.']}],
+  extra:'<b>Ou seja:</b> no caso de A Política, o caminho até São Tomás foi Bizâncio e o grego, não Bagdá.'},
+ {t:'Da imprensa ao papiro',cols:[{h:'Datas',items:[['1495–98.','Aldo Manúcio, o veneziano que a aula aponta como “o sujeito que inventa a editora”, imprime a primeira edição grega das obras de Aristóteles.'],['1831.','Immanuel Bekker organiza a edição de Berlim. A numeração dela (como 1253a, no começo de A Política) é usada até hoje.'],['1891.','É publicada a Constituição dos Atenienses, achada num papiro do Egito: a única obra da coleta de constituições que chegou até nós.']]}]},
+ {t:'O que chegou e o que se perdeu',cols:[
+  {h:'Chegou',items:['Os tratados de ensino (acroamáticos), aquilo que Aristóteles usava nas aulas do Liceu.','O professor fala em 47 obras; as fontes contam cerca de 30 autênticas, e o resto é duvidoso ou de discípulos.']},
+  {h:'Perdeu-se',items:['Os diálogos escritos para o público (exotéricos), que Cícero elogiava pelo estilo.','Deles restam só fragmentos, como os do Protréptico, editado no Brasil como “Convite à Filosofia”.']}],
+  extra:'A história do porão de Escépsis vem de Estrabão e Plutarco e hoje é questionada: provavelmente havia outras cópias de parte dos tratados, por exemplo em Alexandria.'}
+],links:[['A Política · revisão','A página de revisão da aula','../politica/'],['Slides da aula','As anotações completas','../politica/aula/']]}
+],
+doubts:['Parada 5: o nome do tradutor está truncado na transcrição da aula; pelo contexto, deve ser Boécio.'],
+foot:'“Na aula”: o que o professor contou, pela transcrição. “Nas fontes” <span class="chip">fora da aula</span>: Stanford Encyclopedia of Philosophy, Britannica e Internet Encyclopedia of Philosophy.'
+};
+</script>
+<script src="../../assets/estudo.js"></script>
+</body>
+</html>

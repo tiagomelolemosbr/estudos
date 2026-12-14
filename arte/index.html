@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>História da Arte · revisão</title>
+<meta name="claude:search" content="Página de revisão de um curso de história da arte, da Pré-história a Roma, com panorama histórico, características de cada período com o porquê e as obras principais com foto. Tem um mapa mental em passos sobre para que a arte servia em cada época e notas tiradas do livro A História da Arte, de Gombrich. Parece um caderno de estudo ilustrado, como um resumo de manual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16110e);--ink:light-dark(#1b1512,#f3ece6);--soft:light-dark(#5d5049,#bcaea4);--terra:#c4572b;--terra2:light-dark(#fbe6db,#3a1f13);--lapis:light-dark(#1f4fa0,#8fb0ec);--line:light-dark(#e8ddd5,#3a2e27);--card:light-dark(#fff,#1f1814)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(38px,6vw,64px)}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:clamp(24px,3vw,32px);margin-top:8px}
+a{color:var(--lapis)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--terra);color:#1b1512;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero p{font-size:18px;max-width:34em;margin:14px 0 0}
+.hero .meta{font-size:15px;margin-top:18px}
+.prog{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 clamp(28px,4vw,56px)}
+.prog span{background:#1b1512;color:#fbe6db;border-radius:99px;padding:4px 12px;font-size:14px}
+.prog span.off{background:transparent;color:#1b1512;border:1px solid #1b1512}
+.collage{display:grid;grid-template-columns:1.1fr 1fr 0.8fr;gap:8px;align-items:end}
+.collage img{width:100%;object-fit:cover;border-radius:4px 4px 0 0}
+.collage img:nth-child(1){aspect-ratio:3/4}
+.collage img:nth-child(2){aspect-ratio:4/5}
+.collage img:nth-child(3){aspect-ratio:2/3.4}
+nav.scroll{position:sticky;top:0;z-index:5;background:#1b1512;display:flex;gap:4px;padding:8px max(5vw,16px);white-space:nowrap;overflow-x:auto}
+nav.scroll a{color:#fbe6db;text-decoration:none;padding:8px 12px;border-radius:6px;font-size:15px;flex:none}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:#3a2e27;outline:none}
+.key{font-size:15px;color:var(--soft);margin:0 0 6px}
+.chip{display:inline-block;font-size:12.5px;font-weight:700;color:#fff;background:var(--lapis);border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:1px}
+:root .chip{color:light-dark(#fff,#0e1a33)}
+.doubt{display:inline-block;font-size:12.5px;font-weight:700;color:#1b1512;background:#f2c14e;border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:1px}
+/* mapa */
+.map{background:#1b1512;color:#f3ece6}
+.map .key{color:#bcaea4}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0;margin-top:28px;counter-reset:s}
+.step{position:relative;padding:0 26px 26px 0}
+.step .box{background:#2a201b;border-radius:8px;overflow:hidden;height:100%;display:flex;flex-direction:column}
+.step img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.step .tx{padding:14px 16px 16px}
+.step .era{font-size:14px;color:#f0a37f}
+.step h4{font:400 24px/1.1 Marcellus,Georgia,serif;margin:4px 0 8px}
+.step .q{font-size:15px;margin:0 0 6px}
+.step .q b{color:#f0a37f;font-weight:600}
+.step::after{content:"→";position:absolute;right:2px;top:38%;font-size:22px;color:#f0a37f}
+.step:last-child::after{content:none}
+.turns{margin-top:10px;display:grid;gap:8px}
+.turns div{border-left:3px solid var(--terra);padding:4px 0 4px 14px}
+/* módulos */
+.mod{border-top:1px solid var(--line)}
+.modhead{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-bottom:10px}
+.modhead .n{font-family:Marcellus,Georgia,serif;font-size:20px;color:var(--terra)}
+.lead{font-size:18px;max-width:46em;color:var(--soft);margin:10px 0 0}
+.period{margin-top:clamp(34px,5vw,60px)}
+.period .when{color:var(--terra);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);margin-top:18px}
+.cols h5{font:700 15px/1.3 Figtree,sans-serif;margin:0 0 8px;color:var(--terra)}
+ul.pts{margin:0;padding-left:20px}
+ul.pts li{margin:0 0 8px}
+.why{display:block;color:var(--soft);font-size:15.5px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:18px;margin-top:22px}
+.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:4/3.3;object-fit:cover;background:var(--terra2)}
+.gal figcaption{padding:10px 12px 12px;font-size:15px;line-height:1.45}
+.gal figcaption b{display:block;font-size:16px}
+.gal .d{color:var(--soft);font-size:14px}
+.callout{background:var(--terra2);border-radius:8px;padding:16px 18px;margin-top:22px;max-width:60em}
+.callout b{color:var(--terra)}
+/* a seguir */
+.next{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px;margin-top:20px}
+.next div{border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:15px}
+.next div span{color:var(--terra);font-weight:700;margin-right:6px}
+.next div.done{background:var(--terra2);border-color:transparent}
+.next div.now{border-color:var(--terra);border-width:2px}
+.doubts li{margin-bottom:10px}
+footer{font-size:14px;color:var(--soft)}
+footer details{margin-top:8px}
+footer summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+@media(max-width:760px){.hero .wrap,.cols{grid-template-columns:minmax(0,1fr)}.step{padding-right:0}.step::after{content:"↓";right:auto;left:50%;top:auto;bottom:0}.step{padding-bottom:34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>História da Arte</h1>
+      <p>Revisão do curso da Bruna Sahão, da Pré-história a Roma. Para cada período: o que acontecia, como era a arte e por quê, e as obras para lembrar.</p>
+      <p class="meta">Anotações das aulas, completadas com <i>A História da Arte</i>, de E. H. Gombrich (LTC). <a href="../" style="color:#1b1512;font-weight:700">← Meus estudos</a></p>
+      <div class="prog"><span>Mód. 2 · Pré-história e Egito</span><span>Mód. 3 · Grécia</span><span>Mód. 4 · Etruscos e Roma (em andamento)</span><span class="off">Mód. 5 a 19 · a seguir</span></div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <img src="img/nebamun.jpg" alt="">
+      <img src="img/exekias.jpg" alt="">
+      <img src="img/augusto.jpg" alt="">
+    </div>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Seções">
+  <a href="#mapa">Mapa mental</a><a href="#modulo-2">2 · Pré-história e Egito</a><a href="#modulo-3">3 · Grécia</a><a href="#modulo-4">4 · Etruscos e Roma</a><a href="#a-seguir">A seguir</a><a href="#duvidas">Dúvidas</a>
+</nav>
+
+<section class="band map" id="mapa">
+  <div class="wrap">
+    <h2>Para que servia a arte</h2>
+    <p class="key">A linha que costura os módulos: muda a função da arte, muda o jeito de representar.</p>
+    <div class="steps" id="steps"></div>
+    <div class="turns" id="turns"></div>
+  </div>
+</section>
+
+<main id="mods"></main>
+
+<section class="band mod" id="a-seguir">
+  <div class="wrap">
+    <h2>O curso inteiro</h2>
+    <p class="lead">Os módulos como aparecem na plataforma. Esta página cresce à medida que as aulas forem anotadas.</p>
+    <div class="next" id="next"></div>
+  </div>
+</section>
+
+<section class="band mod" id="duvidas">
+  <div class="wrap">
+    <h2>Leituras para conferir</h2>
+    <p class="lead">Trechos das fichas em que a letra ficou ambígua. Aparecem marcados com <span class="doubt">conferir</span> ao longo da página.</p>
+    <ul class="pts doubts" id="doubts"></ul>
+  </div>
+</section>
+
+<footer class="band mod">
+  <div class="wrap">
+    <p>Texto comum: anotações da aula. <span class="chip">Gombrich</span> marca o que veio do livro. As datas seguem as anotações; quando o livro ou o museu dão outra data, está dito no item.</p>
+    <details><summary>Créditos das fotos (Wikimedia Commons)</summary><ul class="pts" id="cred"></ul></details>
+  </div>
+</footer>
+
+<script>
+{
+const G='<span class="chip">Gombrich</span>';
+const D='<span class="doubt">conferir</span>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const steps=[
+ ['altamira','até c. 4.000 a.C.','Pré-história','Magia','a imagem age sobre a coisa: pintar a presa ajuda a caçá-la.'],
+ ['nebamun','3.100 a 332 a.C.','Egito','Eternidade','manter o morto vivo. Desenha-se o que se sabe, não o que se vê, e por regras fixas.'],
+ ['kleobis','séc. VII e VI a.C.','Grécia arcaica','Herança egípcia','corpo ainda rígido e frontal, mas as regras deixam de ser sagradas.'],
+ ['doriforo','séc. V e IV a.C.','Grécia clássica','O olho manda','escorço, contraposto e cânon: o corpo ideal, calculado pela observação.'],
+ ['laocoonte','séc. IV a I a.C.','Helenismo','Emoção','drama e movimento; arte pela arte, colecionadores e cópias.'],
+ ['sarcofago','750 a 500 a.C.','Etruscos','Vida feliz depois','tumbas pintadas com banquetes e danças; terracota e bronze.'],
+ ['augusto','séc. I a.C. a V d.C.','Roma','Poder e realismo','retrato fiel, propaganda do império e engenharia com o arco.']
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><div class="box"><img src="img/${s[0]}.jpg" alt=""><div class="tx"><div class="era">${s[2]} · ${s[1]}</div><h4>${s[3]}</h4><p class="q"><b>Função:</b> ${s[4]}</p></div></div></div>`).join('');
+const turns=[
+ 'Da magia ao túmulo: a imagem continua tendo poder, mas agora serve para a vida depois da morte.',
+ 'Do Egito à Grécia: os gregos herdam a fórmula egípcia e passam a corrigi-la pelo que os olhos veem. O pé visto de frente (c. 500 a.C.) marca a virada.'+G,
+ 'Da Grécia a Roma: os romanos copiam e colecionam os gregos, mas trocam a beleza ideal pelo retrato fiel e põem a arte a serviço do poder.'
+];
+document.getElementById('turns').innerHTML=turns.map(t=>`<div>${t}</div>`).join('');
+
+const mods=[
+{id:'modulo-2',n:'Módulo 2',t:'Pré-história e Antigo Egito',lead:'Antes de tudo, a ressalva da aula: arte antiga é uma disciplina ideológica, os termos costumam ser reducionistas, não há evolução linear e não temos uma definição única do que é arte. Gombrich abre o livro no mesmo tom: não existe a Arte com A maiúsculo, existem artistas, e a arte do passado só se entende sabendo para que ela servia.',
+ periods:[
+ {t:'Pré-história',when:'até a invenção da escrita',
+  pano:[
+   'Paleolítico (40.000 a 10.000 a.C.): caçadores e coletores.',
+   'Neolítico (10.000 a 4.000 a.C.): agricultura. Depois surge a escrita, e com ela termina a Pré-história.',
+   'Registros mais antigos: 73.000 anos. A pintura figurativa mais antiga fica em Bornéu, na Indonésia (cerca de 40.000 anos). Depois apareceu um javali em Celebes, também na Indonésia (45.500 anos), e outra ainda mais antiga.'+D,
+   'As primeiras pinturas foram descobertas no séc. XIX. A datação é feita pelas rochas.'],
+  car:[
+   ['Ritual e culto, não decoração.','Essa foi a função da arte até o séc. XIX. Os animais pintados ligam-se à necessidade de abater a presa.'],
+   ['Magia de caça.'+G,'As figuras ficam em lugares escuros e inacessíveis, às vezes pintadas umas sobre as outras. Ninguém se arrastaria até lá só para enfeitar. A explicação mais provável: pintar a presa dava poder sobre o animal real.'],
+   ['Mãos em positivo e em negativo.','Positivo: a mão suja de pigmento é apoiada direto na parede. Negativo: o pigmento é soprado em volta da mão.'],
+   ['Megálitos (mega = grande, lito = pedra).','Menir: uma pedra. Dólmen: uma "mesa" de pedras. Cromlech: pedras em círculo, como Stonehenge, alinhado com o sol.']],
+  obras:[
+   ['altamira','Bisão de Altamira','c. 18.500 a.C.'+D,'Santillana del Mar, Espanha. A primeira caverna pintada a ser descoberta.'],
+   ['lascaux','Caverna de Lascaux','c. 17.500 anos atrás','Montignac, França. Gombrich dá "uns 15.000 anos".'],
+   ['willendorf','Vênus de Willendorf','c. 20.000 a.C.','Calcário, 11 cm.'],
+   ['stonehenge','Stonehenge','3.100 a 1.600 a.C.','Reino Unido. Cromlech alinhado com o sol.']]},
+ {t:'Antigo Egito',when:'3.100 a 332 a.C.',
+  pano:[
+   'Unificação e autonomia: o Baixo Egito (norte, no delta do Nilo) e o Alto Egito (sul) se unem. Narmer é o primeiro rei do Egito unificado.',
+   'Cresce a escrita. Hieróglifo quer dizer "escrita sagrada". A Pedra de Roseta traz um decreto promulgado em 196 a.C., em Mênfis, em nome do rei Ptolomeu V.',
+   '30 dinastias.',
+   'Os egípcios nunca definiram "arte": os objetos eram instrumentos de culto aos deuses e ao faraó, voltados para a vida depois da morte.',
+   'O faraó era um ser divino. A pirâmide preservava o corpo dele e o ajudava a subir para junto dos deuses.'+G],
+  car:[
+   ['Feita para os mortos.','Toda a produção artística tinha esse fim. Representar a pessoa preservava o "Ka", o espírito. Segundo Gombrich, um dos nomes do escultor era "aquele que mantém vivo".'+G],
+   ['Inteireza, não beleza.','Cada parte aparece pelo ângulo mais característico: rosto de perfil, olho e tronco de frente, braços e pernas de lado. Por quê: desenhavam o que sabiam que existia, não o que se via de um ponto. Uma figura "cortada" pela perspectiva não poderia receber as oferendas.'+G],
+   ['Hierarquia de tamanho.','O mais importante é desenhado maior: o faraó maior que os servos, e até que a esposa.'],
+   ['Regras, não invenção.','A arte não era feita para inovar: as mesmas regras foram seguidas por 3.000 anos. O melhor artista era o que mais se parecia com os mestres antigos. O homem tem a pele mais escura que a mulher, e as estátuas sentadas põem as mãos nos joelhos.'+G],
+   ['Ordem geométrica, olhar preciso.','O desenho segue uma grade de linhas, mas as aves e os peixes são tão exatos que os zoólogos reconhecem as espécies.'+G+' Na aula: tendência a geometrizar e, ao mesmo tempo, mais naturalidade, mas ainda sem ciência óptica.'],
+   ['A exceção: Akhenaton (c. 1345 a.C.).','Funda uma religião monoteísta: um só deus, Aton, o disco solar. Muda a religião, muda a arte: figuras mais naturais e humanizadas, brincando com as filhas, sem a pose solene. Quando ele morre, a arte volta às regras.']],
+  obras:[
+   ['narmer','Paleta de Narmer','c. 3.000 a.C.','Primeiro rei do Egito unificado. Mostra o rosto de perfil com o olho de frente e a hierarquia de tamanho.'],
+   ['rahotep','Príncipe Rahotep e a esposa Nofret','c. 2.610 a.C.','Ele com a pele mais escura, ela mais clara: a regra em ação.'],
+   ['djoser','Pirâmide de Djoser','c. 2.600 a.C.','Saqqara. Em degraus, para subir: a ideia era chegar ao sol. O revestimento de calcário refletia a luz.'],
+   ['giza','Esfinge e pirâmides de Gizé','c. 2.500 a.C.','Quéops, Quéfren e Miquerinos, da 4ª dinastia. Construídas com rampas.'],
+   ['nebamun','Tumba de Nebamun','c. 1.400 a.C.','Um olhar mais atento para a natureza, dentro das regras de sempre.'],
+   ['akhenaten','Akhenaton e Nefertiti com as filhas','c. 1.345 a.C.','Aton, o disco solar, no alto. Uma cena de família, e não de poder.'],
+   ['nefertiti','Busto de Nefertiti','c. 1.345 a.C.','Um dos olhos nunca recebeu a incrustação.'],
+   ['roseta','Pedra de Roseta','196 a.C.','O mesmo decreto escrito em três escritas, o que permitiu decifrar os hieróglifos.']]}
+ ]},
+{id:'modulo-3',n:'Módulo 3',t:'Arte Grega',lead:'A Grécia Antiga vai do séc. VII ao I a.C., sem um Estado centralizado. Três períodos: Arcaico, Clássico e Helenístico, com a cerâmica correndo em paralelo. A diferença em relação ao Egito: os artistas não se limitaram a seguir regras. Buscaram a própria experiência, observando a natureza. Gombrich chama a virada de "o Grande Despertar" (de 520 a 420 a.C.), a mesma época em que nascem a filosofia, a ciência e o teatro.',
+ periods:[
+ {t:'Cerâmica',when:'do séc. IX ao V a.C.',
+  pano:['É o que podemos ver da pintura grega: dos murais quase nada sobrou.','Os vasos sempre contam uma história. Existem cerca de 90.000 espalhados pelo mundo.'],
+  car:[
+   ['Geométrico (1.100 a 700 a.C.).','Faixas e padrões. Depois aparece a figura humana, ainda à maneira egípcia: de lado, num ritual funerário, narrando uma história.'],
+   ['Figuras negras (séc. VI a.C.).','Figuras pretas sobre o barro. Ainda de perfil, com o olho de frente, mas os corpos já não seguem a regra egípcia.'+G],
+   ['Figuras vermelhas e o escorço (c. 500 a.C.).','O fundo é pintado de preto e a figura fica na cor do barro. Primeiro pé desenhado visto de frente: o artista passa a mostrar o que vê de um ângulo, e não tudo o que sabe. Para Gombrich, nesse momento a velha arte estava "morta e enterrada".'+G]],
+  obras:[
+   ['dipylon','Ânfora do Dípilo','c. 750 a.C.'+D,'Estilo geométrico. Lamentação do morto: aparece a figura humana.'],
+   ['exekias','Aquiles e Ájax jogando, de Exéquias','c. 540 a.C.','Figuras negras.'],
+   ['euthymides','A despedida do guerreiro, de Eutímides','c. 500 a.C.','Figuras vermelhas. O primeiro escorço: o pé esquerdo, de frente, aparece como cinco bolinhas.']]},
+ {t:'Período Arcaico',when:'séc. VII e VI a.C.',
+  pano:['As estátuas tinham cor: não eram brancas.','Não mudaram o que representavam, mas como representavam.'],
+  car:[
+   ['Korê e kouros.','Korê (plural korai): estátua feminina, vestida, para adornar os templos. Kouros (plural kouroi): estátua masculina, nua.'],
+   ['Rigidez e sorriso arcaico.','Figura frontal e rígida, ainda com influência egípcia, mas já buscando a proporção entre os membros.'],
+   ['Rumo ao clássico.','O Efebo de Kritios (c. 480 a.C.) apoia o peso numa perna: a estátua passa a sugerir o tempo passando.']],
+  obras:[
+   ['kleobis','Kleobis e Biton','c. 590 a.C.','Mármore. Cabelos compridos para dar estabilidade ao pescoço.'],
+   ['rampin','Cavaleiro Rampin','c. 550 a.C.','Mármore. Sorriso arcaico.'],
+   ['kritios','Efebo de Kritios','c. 480 a.C.','A transição para o período clássico.']]},
+ {t:'Período Clássico',when:'séc. V e IV a.C.',
+  pano:['Democratização do pensamento: da oligarquia para a democracia.','Mais movimento e deslocamento do corpo.','Muito do que vemos são cópias romanas de originais gregos em bronze.'],
+  car:[
+   ['O cânon de Policleto.','Um esquema de medidas para o corpo, o primeiro tratado sobre beleza e harmonia na arte.'],
+   ['Contraposto.','Um lado do corpo em movimento e o outro em repouso: o peso numa perna só.'],
+   ['Beleza ideal.','Anatomia observada com precisão e depois idealizada. Gombrich chama isso de "o reino da beleza".'+G],
+   ['As três ordens da arquitetura.','Base, coluna e capitel, e o diâmetro da coluna define o resto. Dórica: mais grossa, capitel liso. Jônica: mais fina, capitel com volutas. Coríntia: a mais fina, capitel com motivos vegetais.'],
+   ['O templo é a casa da deusa.','Os templos não eram feitos para os fiéis. No naos ficava a morada da deusa, uma estátua gigante. No opistódomo ficavam os sacerdotes para fazer as orações.']],
+  obras:[
+   ['discobolo','Discóbolo, de Míron','c. 450 a.C.','O lançador: mais dinamismo e mais beleza.'],
+   ['doriforo','Doríforo, de Policleto','c. 450 a.C.','O cânon e o contraposto.'],
+   ['partenon','Partenon','432 a.C.','Templo de Atena, deusa da sabedoria. Dentro ficava a Atena Partenos, com 11 m, de madeira e colorida (hoje só há cópia romana).'],
+   ['erecteion','Pórtico das Cariátides, Erecteion','421 a.C.','A estátua é a coluna.'],
+   ['hermes','Hermes com Dionísio, de Praxíteles','c. 330 a.C.','Na lista da aula também: Niké (séc. V, Atenas), Íris (Fídias), Afrodite de Cnido (Praxíteles, cópia), Apolo do Belvedere (cópia de um bronze de Leócares, Vaticano), Bronzes de Riace (provavelmente do ateliê de Policleto) e a Tumba do Mergulhador (afresco de c. 480 a.C., uma raridade: os gregos não decoravam tumbas).']]},
+ {t:'Período Helenístico',when:'séc. IV a I a.C.',
+  pano:[
+   'Helenos é como os gregos se chamavam.',
+   'Começa com o fim da independência. Filipe da Macedônia domina a Grécia, e Alexandre a conquista em 336 a.C. Por admirá-la, espalha e incorpora a cultura grega no império.',
+   'Cultura helenística = Grécia + os povos conquistados por Alexandre. Os centros passam a ser Alexandria, Antioquia e Pérgamo.'+G],
+  car:[
+   ['Mais drama e emoção.','Os gregos perdem a independência, e isso muda a arte: corpos em tensão e cenas dramáticas.'],
+   ['Arte pela arte.'+G,'A arte se solta da magia e da religião. O desafio passa a ser técnico: mostrar movimento, expressão e tensão. Surgem os colecionadores, que pagam caro por originais e mandam fazer cópias.'],
+   ['Coríntio e luxo.'+G,'A coluna coríntia combina com as cidades ricas do Oriente.']],
+  obras:[
+   ['samotracia','Vitória de Samotrácia','c. 190 a.C.','Mármore. Louvre.'],
+   ['laocoonte','Laocoonte e seus filhos','original de c. 150 a.C.','Provável cópia em mármore, do séc. I a.C., de um original em bronze. Vaticano. O sacerdote que avisa Troia para não aceitar o cavalo; Atena manda duas serpentes (Eneida, de Virgílio). Precisão anatômica.'],
+   ['torso','Torso do Belvedere, de Apolônio de Atenas','séc. I a.C.','Mármore. Talvez seja uma cópia, e não se sabe quem representa. Michelangelo o copiou num dos ignudi da Capela Sistina.']]}
+ ]},
+{id:'modulo-4',n:'Módulo 4',t:'Etruscos e Roma',lead:'O módulo ainda está em andamento (50%). Por enquanto: os etruscos e o começo de Roma.',
+ periods:[
+ {t:'Etruscos',when:'750 a 500 a.C.',
+  pano:['A Etrúria era uma região da Itália: uma "cultura pré-italiana".','Língua sem raiz indo-europeia.','Viviam em pequenas vilas de cabanas e adoravam vários deuses.','A Necrópole de Monterozzi, em Tarquinia, tem tumbas com afrescos por dentro.'],
+  car:[
+   ['O arco.','Os etruscos inventaram o arco (de 180°) e a arquitetura curva. Os romanos copiaram depois, e o arco virou a marca de Roma.'],
+   ['Pós-morte feliz.','As tumbas mostram banquetes e danças: uma vida depois da morte para ser desfrutada com os deuses.'],
+   ['Gestualidade das mãos.','Nas estátuas e nas pinturas, as mãos falam.'],
+   ['Mulheres valorizadas.','Aparecem nos banquetes e nos sarcófagos ao lado do marido.']],
+  obras:[
+   ['veio','Apolo de Veio','c. 500 a.C.','Terracota.'],
+   ['sarcofago','Sarcófago dos Esposos, Cerveteri','530 a 520 a.C.','Terracota. O casal reclinado como num banquete.'],
+   ['leoas','Tumba das Leoas, Tarquinia','480 a 460 a.C.'+D,'Afresco. A Tumba do Triclínio, da mesma época, inspirou "A dança" de Matisse (1909).'],
+   ['loba','Loba Capitolina','c. 450 a.C.'+D,'Bronze.'],
+   ['quimera','Quimera de Arezzo','c. 400 a.C.','Bronze e cobre.']],
+  extra:'Na lista da aula também: Cena de banquete (473 a.C., Tumba dos Leopardos: simpósio, só beber, com ovos, salames e atum), o Sarcófago "do obeso" (começo do séc. III a.C.), cerâmica com a incisão "Eu sou de Ramutha Kansinai" (630 a 590 a.C.), o Retrato de Larthia Seianti (terracota policromada, 150 a 130 a.C.) e a Mater Matuta (450 a.C., terracota).'},
+ {t:'Roma Antiga',when:'séc. I a.C. a V d.C. (fase do Império)',
+  pano:[
+   '168 a.C.: começa a conquista da Grécia. Os romanos incorporam parte da cultura grega, além dos saques.',
+   'Começam a fazer réplicas e a colecionar por conta própria. Chamam os gregos de "clássicos".',
+   'De 27 a.C. a 14 d.C.: Caio Otávio, ou Otaviano, o Augusto, sobrinho-neto de Júlio César.'+D,
+   'A maioria dos artistas em Roma era grega.'+G],
+  car:[
+   ['Grandes retratistas.','Mostram as particularidades de cada rosto, e não a idealização de uma beleza. Querem congelar e "divinizar" os antepassados.'],
+   ['Por que tão realistas.'+G,'Nos funerais, levavam-se imagens de cera dos antepassados: o retrato guardava a alma, como no Egito. Mesmo solenes, os retratos romanos não lisonjeiam: o imperador Vespasiano parece um banqueiro próspero.'],
+   ['Arte a serviço do poder.','A estátua do imperador mostra poder político e militar. A Coluna de Trajano conta as campanhas militares como uma reportagem de guerra.'+G],
+   ['Engenharia e o arco.'+G,'Estradas, aquedutos, abóbadas e o Panteão. No Coliseu, a estrutura é romana (os arcos) e a fachada usa as três ordens gregas como enfeite.']],
+  obras:[
+   ['barberini','Patrício com os bustos dos antepassados (Togado Barberini)','fim do séc. I a.C.','O costume de guardar e carregar o rosto dos mortos. Na aula, o exemplo foi o Busto de Pater Familias (c. 50 a.C.).'],
+   ['augusto','Augusto de Prima Porta','séc. I d.C.','Mármore. A pose lembra o Doríforo de Policleto: figura serena, com poder político e militar.']]}
+ ]}
+];
+
+const li=a=>`<li>${a}</li>`;
+document.getElementById('mods').innerHTML=mods.map(m=>`<section class="band mod" id="${m.id}"><div class="wrap">
+ <div class="modhead"><span class="n">${m.n}</span><h2>${m.t}</h2></div><p class="lead">${m.lead}</p>
+ ${m.periods.map(p=>`<article class="period"><span class="when">${p.when}</span><h3>${p.t}</h3>
+  <div class="cols"><div><h5>Panorama</h5><ul class="pts">${p.pano.map(li).join('')}</ul></div>
+  <div><h5>Características</h5><ul class="pts">${p.car.map(c=>li(`<b>${c[0]}</b> <span class="why">${c[1]}</span>`)).join('')}</ul></div></div>
+  <div class="gal">${p.obras.map(o=>`<figure><img src="img/${o[0]}.jpg" alt="${esc(o[1])}" loading="lazy"><figcaption><b>${o[1]}</b><span class="d">${o[2]}</span><br>${o[3]}</figcaption></figure>`).join('')}</div>
+  ${p.extra?`<div class="callout">${p.extra}</div>`:''}
+ </article>`).join('')}
+</div></section>`).join('');
+
+const course=[['Comece por aqui!','done'],['Introdução · Arte na Pré-história e Antigo Egito','done'],['Arte Clássica · Arte Grega','done'],['Arte Clássica · Arte Etrusca e Arte Romana','now'],['Arte Clássica · Arte Romana e Arte Paleocristã'],['Arte Medieval · As iluminuras. Arte Carolíngia'],['Arte Medieval · Arte Bizantina'],['Arte Medieval · Românico na Europa'],['Arte Medieval · Gótico na Europa'],['Aulão extra da Arte Medieval'],['Arte Moderna · Renascimento na Itália'],['Arte Moderna · Renascimento italiano e flamengo'],['Arte Moderna · Leonardo da Vinci. Michelangelo…'],['Arte Moderna · Barroco na Europa'],['Aulões extras da Arte Moderna'],['Arte Contemporânea · Neoclássico…'],['Arte Contemporânea · Romântico. Realismo…'],['Arte Contemporânea · Van Gogh. Gauguin…'],['Arte Contemporânea · As Vanguardas do séc. XX']];
+document.getElementById('next').innerHTML=course.map((c,i)=>{const h=[2,3,4].includes(i+1)?`<a href="#modulo-${i+1}">${c[0]}</a>`:c[0];return `<div class="${c[1]||''}"><span>${i+1}</span>${h}${c[1]==='now'?' · em andamento':''}</div>`}).join('');
+
+const doubts=[
+ 'Ficha 1, Pré-história: depois do javali de Celebes (45.500 anos), há uma linha sobre um achado "ainda mais antigo" cuja data não consegui ler (51.000? 44.000?).',
+ 'Ficha 1: Altamira anotada como "a.C. 18.500". A data de Lascaux está em "anos atrás", e a de Altamira parece estar em "a.C.".',
+ 'Ficha 3, Egito: as duas últimas linhas (algo sobre "influência da Mesopotâmia" e "com os deuses, 1º soberano do Egito") ficaram de fora até você confirmar.',
+ 'Ficha 5, Grécia: o vaso de 750 a.C. foi lido como "Dípilo".',
+ 'Ficha 6, Clássico: no fim, uma obra com "naturalismo idealizado" e "cópias romanas costumam..." ficaram de fora.',
+ 'Módulo 4, ficha 1: as datas das Tumbas das Leoas e do Triclínio (li 480 a 460 a.C.; os museus costumam dar c. 520 a.C. para a das Leoas) e a da Loba Capitolina.',
+ 'Módulo 4, ficha 2: Augusto anotado "até 19 d.C."? Ele governou até morrer, em 14 d.C.'];
+document.getElementById('doubts').innerHTML=doubts.map(li).join('');
+
+const cred={altamira:"Altamira, bison.jpg",lascaux:"Lascaux painting.jpg",willendorf:"Venus von Willendorf 01.jpg",stonehenge:"Summer Solstice Sunrise over Stonehenge 2005.jpg",narmer:"Kairo Museum Narmer-Palette Replik 02.jpg",djoser:"Pyramid of Djoser 2010.jpg",giza:"Great Sphinx of Giza (أبو الهول).jpg",rahotep:"Ägyptisches Museum Kairo 2016-03-29 Rahotep Nofret 01.jpg",nebamun:"Tomb of Nebamun.jpg",akhenaten:"Akhenaten, Nefertiti and their children.jpg",nefertiti:"Nofretete Neues Museum.jpg",roseta:"Rosetta Stone, British Museum.jpg",dipylon:"NAMA Atticc grave-amphora by Dipylon Painter.JPG",exekias:"Achilles and Ajax playing dice, detail, Attic black-figured amphora, signed by Exekias as both painter and potter, 540-530 BC, inv. 16757 - Museo Gregoriano Etrusco - Vatican Museums - DSC01051 (cropped).jpg",euthymides:"Arming warrior Staatliche Antikensammlungen 2308.jpg",kleobis:"Kleobis and Biton statue.jpg",rampin:"Rampin rider New Acropolis Museum.jpg",kritios:"ACMA 698 Kritios boy 4.JPG",discobolo:"Discobolus in National Roman Museum Palazzo Massimo alle Terme.JPG",doriforo:"Doryphoros from Pompeii (Naples).jpg",partenon:"Parthenon from west.jpg",erecteion:"Porch of the Caryatids, Erechtheion, Acropolis of Athens, From Southeast.jpg",hermes:"Hermes and the infant Dionysus by Praxiteles.jpg",samotracia:"Winged Victory of Samothrace (1).jpg",laocoonte:"Laocoön and his sons group.jpg",torso:"Belvedere Torso Musei Vaticani (cropped).jpg",veio:"Apollo di Veio - Museo di Villa Giulia 1.jpg",sarcofago:"Sarcophagus of the Spouses from Villa Giulia in Rome.jpg",leoas:"Tomba delle leonesse, 520 ac ca., 07.jpg",loba:"The Capitoline Wolf, Musei Capitolini, Rome (13840968834).jpg",quimera:"The Chimera of Arezzo, 400 BC, 224249.jpg",augusto:"Augustus of Prima Porta (inv. 2290).jpg",barberini:"Togato Barberini.jpg"};
+document.getElementById('cred').innerHTML=Object.values(cred).map(f=>`<li><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.replace(/ /g,'_'))}">${esc(f)}</a></li>`).join('');
+}
+</script>
+</body>
+</html>

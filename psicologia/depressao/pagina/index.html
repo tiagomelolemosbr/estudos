@@ -1,0 +1,534 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Depressão é descompressão</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE everyday study: a calm class handout; every sentence is the professor's or the student's own
+   IDEA lesson cards you page through, quotes arranged by concept and linked to each other
+   PICTURE small working diagrams: the spring, the three days, the two chairs, the cloze flashcard
+   COLOUR light warm-grey ground, white cards, ink #1B2230; orange #A84E16 = compressão; blue #2F5D8C = descompressão e espírito
+   TYPE Inter only, weights for hierarchy
+   LAYOUT one card per screen under a thin bar, prev/next below; cards stack and scroll on phone */
+:root{color-scheme:light dark;--bg:light-dark(#F3F1EC,#14171D);--card:light-dark(#FFFFFF,#1C2028);--ink:light-dark(#1B2230,#ECEAE4);--muted:light-dark(#5A6170,#A9AFBA);--line:light-dark(#E3DFD6,#2E333D);--soft:light-dark(#F7F5F0,#232833);--comp:light-dark(#A84E16,#E59A63);--comp-soft:light-dark(#FBF0E7,#33261E);--comp-line:light-dark(#EBCBB2,#5A3C28);--dec:light-dark(#2F5D8C,#8DB4E0);--dec-soft:light-dark(#EBF1F8,#1D2838);--dec-line:light-dark(#BFD0E4,#34507A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+.bar{display:flex;align-items:center;gap:16px;padding:12px max(3vw,16px,env(safe-area-inset-right,0px)) 10px max(3vw,16px,env(safe-area-inset-left,0px));padding-top:calc(12px + env(safe-area-inset-top,0px))}
+.bar b{font-weight:600;font-size:15px}
+.bar .sp{flex:1}
+.prog{height:3px;background:var(--line);position:relative;flex:1;max-width:320px;border-radius:2px}
+.prog i{position:absolute;inset:0 auto 0 0;background:var(--dec);border-radius:2px;transition:width .3s}
+.nb{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-weight:600;font-size:14px;min-height:40px}
+.nb:hover{border-color:var(--muted)}
+.deck{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;overflow-y:auto;padding:4px max(3vw,12px,env(safe-area-inset-right,0px)) 12px max(3vw,12px,env(safe-area-inset-left,0px))}
+.poster{max-width:1120px;margin:0 auto;min-height:100%;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3.4vw,48px);display:flex;flex-direction:column;gap:clamp(14px,2vw,22px)}
+.meta{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
+.h{font-weight:700;letter-spacing:-.02em;line-height:1.15;font-size:clamp(24px,3vw,38px);max-width:30ch}
+.lbl{font-size:13px;font-weight:600;color:var(--muted)}
+.say{font-size:16px;line-height:1.6}
+.say.big{font-size:clamp(17px,1.7vw,20px)}
+.src{font-size:12px;font-weight:600;color:var(--muted);text-transform:lowercase;margin-top:2px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;background:var(--card)}
+.box.comp{background:var(--comp-soft);border-color:var(--comp-line)}
+.box.comp .lbl{color:var(--comp)}
+.box.dec{background:var(--dec-soft);border-color:var(--dec-line)}
+.box.dec .lbl{color:var(--dec)}
+.box.soft{background:var(--soft)}
+.flow{display:flex;align-items:stretch;gap:10px}
+.flow>.box{flex:1}
+.arr{flex:none;align-self:center;font-size:22px;color:var(--muted)}
+.formula{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:clamp(26px,2.8vw,36px);line-height:1.1}
+.foot{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:14px;border-top:1px solid var(--line)}
+.foot .code{margin-left:auto;font-size:13px;color:var(--muted)}
+.go{background:var(--dec-soft);color:var(--dec);border:0;border-radius:40px;padding:7px 14px;font-size:14px;font-weight:600;min-height:36px}
+.go:hover,.go:focus-visible{background:var(--dec);color:var(--card)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 14px;font-weight:600;font-size:14px;min-height:42px;text-align:left}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.fig{position:relative;min-height:320px;background:var(--soft);border-radius:12px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.mrow{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;border-top:1px solid var(--line);padding-top:12px}
+.mrow .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.node{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 14px;font-weight:600;font-size:15px;min-height:44px}
+.node.comp{background:var(--comp-soft);border-color:var(--comp-line)}
+.node.dec{background:var(--dec-soft);border-color:var(--dec-line)}
+.node:hover{border-color:var(--muted)}
+.cal{display:grid;grid-template-columns:2fr 1fr 1fr;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.day{border:0;border-right:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column;gap:4px;background:var(--card);text-align:left;min-height:120px}
+.day:last-child{border-right:0}
+.day .num{font-size:clamp(34px,4vw,52px);font-weight:700;line-height:1;letter-spacing:-.02em}
+.day[aria-pressed=true]{background:var(--dec-soft)}
+.stands{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;background:var(--soft);padding:16px;border-radius:12px;border:1px solid var(--line)}
+.seat{height:60px;border-radius:16px 16px 8px 8px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px;text-align:center;line-height:1.2;padding:0 4px}
+.seat.eu{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.seat.deus{background:var(--dec);color:#fff;border-color:var(--dec);transition:background .3s}
+.seat.deus.vazia{background:var(--card);color:var(--muted);border:2px dashed var(--muted)}
+.seat.deus.menor{background:var(--comp);border-color:var(--comp);color:#fff}
+.spec{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.spec div{padding:16px 12px;min-height:100px;display:flex;align-items:flex-end;font-weight:600;font-size:14px;line-height:1.3;color:#1B2230}
+.card{border:1px solid var(--line);border-radius:14px;background:var(--soft);min-height:240px;padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:14px;text-align:left;width:100%}
+.card .q{font-weight:600;font-size:clamp(19px,2.2vw,26px);line-height:1.35}
+.card .a{font-size:clamp(17px,1.7vw,20px);color:var(--dec);font-weight:700}
+.card .hint{margin-top:auto;font-size:13px;color:var(--muted)}
+.chk{display:flex;align-items:center;gap:12px;font-size:16px;min-height:44px}
+.chk input{width:22px;height:22px;accent-color:var(--dec)}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chain .go.c{background:var(--comp-soft);color:var(--comp)}
+.chain i{font-style:normal;color:var(--muted)}
+.route{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,auto);grid-auto-flow:column;gap:0 32px}
+.route li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.route .n{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--card);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.route .n.comp{background:var(--comp)}
+.route .n.dec{background:var(--dec)}
+.route b{font-weight:700;font-size:16px;display:block;margin-bottom:2px}
+.route .d{font-size:15px;color:var(--muted);line-height:1.5}
+.route .go{margin:8px 6px 0 0;font-size:13px;min-height:32px;padding:5px 12px}
+.nav{display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px))}
+.count{font-weight:600;font-size:15px;min-width:70px;text-align:center;font-variant-numeric:tabular-nums}
+@media(max-width:860px){.cal{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:640px){.route{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}.g2,.g3{grid-template-columns:1fr}.flow{flex-direction:column}.arr{transform:rotate(90deg)}.mrow{grid-template-columns:1fr}.stands{grid-template-columns:repeat(4,minmax(0,1fr))}.spec{grid-template-columns:1fr 1fr}.spec div{min-height:64px}.cal{grid-template-columns:1fr}.day{border-right:0;border-bottom:1px solid var(--line);min-height:0}.bar .prog{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<header class="bar">
+<b>Depressão · Prof. Diego Reis</b>
+<div class="prog"><i id="progbar"></i></div>
+<span class="sp"></span>
+<button class="nb" data-go="p2">Mapa</button>
+<button class="nb" data-go="p20">Revisar</button>
+</header>
+
+<main class="deck" id="deck">
+
+<section class="slide" id="p1"><div class="poster">
+<div class="meta"><span>Curso Psicologia · Ansiedade e Depressão · Prof. Diego Reis</span><span>1 / 21</span></div>
+<div class="g2" style="align-items:center">
+<div style="display:flex;flex-direction:column;gap:16px">
+<p class="h" style="font-size:clamp(32px,4.4vw,56px)">Depressão</p>
+<div class="box soft"><p class="say big">“Que a compressão e a depressão, a angústia e a depressão, a ansiedade e a depressão, elas são a mesma mola. Vocês entendem isso que eu estou falando para vocês?”</p><p class="src">aula</p></div>
+<div class="seg"><button data-go="roteiro">Começar</button><button data-go="p2">Mapa da aula</button></div>
+</div>
+<div class="fig" style="min-height:340px" id="coverSpring"></div>
+</div>
+<div class="foot"><span class="lbl">Texto: falas da aula e suas anotações, literais</span><span class="code">1 / 21</span></div>
+</div></section>
+
+<section class="slide" id="roteiro"><div class="poster">
+<div class="meta"><span>Roteiro · para quem não viu a aula</span><span>2 / 22</span></div>
+<p class="h">O caminho da aula</p>
+<p class="say big" style="color:var(--muted);max-width:68ch">O professor parte da física, sobe para a metafísica, mostra onde o problema acontece na personalidade, chega a Deus e volta para a prática. Este é o roteiro, em oito passos; os botões levam às falas de cada um.</p>
+<ol class="route">
+<li><span class="n">1</span><div><b>Parte da física</b><p class="d">Energia gera força; força sobre uma área é pressão. A depressão começa como “falta de pressão”: falta energia para gerar movimento.</p><button class="go" data-go="p3">Física</button></div></li>
+<li><span class="n">2</span><div><b>Dá nome aos instrumentos</b><p class="d">A energia muda de nome conforme o instrumento que a guarda. No ser humano, esses instrumentos são os órgãos (órganon).</p><button class="go" data-go="p4">Órganon</button></div></li>
+<li><span class="n">3</span><div><b>Sobe para a metafísica</b><p class="d">Movimento é a passagem da potência (o que pode ser) ao ato (o que é). Cada órgão tem uma potência que pede para virar ato.</p><button class="go" data-go="p5">Potência e ato</button></div></li>
+<li><span class="n comp">4</span><div><b>Define o fenômeno</b><p class="d">Se a potência não vira ato, há compressão: angústia, ansiedade. Se a potência cai, há descompressão: depressão. É a mesma mola, e vale para passado, presente e futuro.</p><button class="go" data-go="p6">A mola</button><button class="go" data-go="p7">Não é só o futuro</button></div></li>
+<li><span class="n">5</span><div><b>Mostra onde acontece</b><p class="d">O órgão precisa de uma presença para se realizar: a bola do meio. E a personalidade tem três pessoas (personagem, crítico, roteirista), cada uma com sua compressão e descompressão.</p><button class="go" data-go="p8">Bola do meio</button><button class="go" data-go="p9">Três pessoas</button><button class="go" data-go="p10">Pós-parto</button></div></li>
+<li><span class="n">6</span><div><b>Explica por que tanta gente cai</b><p class="d">Depois da obra vem o sétimo dia, a contemplação; no dia seguinte, o sonho está morto. Quem põe o sétimo dia numa obra desta terra planta a depressão.</p><button class="go" data-go="p11">Sétimo dia</button><button class="go" data-go="p12">Obras da terra</button></div></li>
+<li><span class="n dec">7</span><div><b>Chega a Deus</b><p class="d">O espírito é o órgão capaz de Deus. Na consciência há uma cadeira só de Deus; vazia, ou ocupada por algo menor, gera angústia e depressão. Sobe-se até Ele por analogia (anagogia).</p><button class="go" data-go="p13">Capax Dei</button><button class="go" data-go="p14">Duas cadeiras</button><button class="go" data-go="p15">Anagogia</button></div></li>
+<li><span class="n">8</span><div><b>Volta para a prática</b><p class="d">Há depressão pelo que não existe; do desânimo à vontade de morrer é a mesma experiência. Examina-se como a mecânica de um carro, e a verdade aprendida precisa virar ato.</p><button class="go" data-go="p16">Coisas que não existem</button><button class="go" data-go="p18">O exame</button><button class="go" data-go="p19">Velocidade da vida</button></div></li>
+</ol>
+<div class="foot"><span class="lbl">Este cartão é um resumo do roteiro; as falas literais estão nos cartões seguintes</span><span class="code">2 / 22</span></div>
+</div></section>
+
+<section class="slide" id="p2"><div class="poster">
+<div class="meta"><span>Mapa da aula</span><span>2 / 21</span></div>
+<p class="h">Mapa</p>
+<div style="display:flex;flex-direction:column;gap:12px">
+<div class="mrow"><p class="lbl">Física</p><div class="chips"><button class="node" data-go="p3">Pressão</button><span class="arr">→</span><button class="node" data-go="p4">Órganon</button><span class="arr">→</span><button class="node" data-go="p5">Potência e ato</button></div></div>
+<div class="mrow"><p class="lbl">A mola</p><div class="chips"><button class="node comp" data-go="p6">Compressão</button><span class="arr">⇄</span><button class="node dec" data-go="p6">Depressão</button><span class="arr">·</span><button class="node" data-go="p7">“Isso aí é uma balela”</button></div></div>
+<div class="mrow"><p class="lbl">Presença</p><div class="chips"><button class="node" data-go="p8">Bola do meio</button><span class="arr">→</span><button class="node" data-go="p9">Três pessoas</button><span class="arr">→</span><button class="node" data-go="p10">Pós-parto</button></div></div>
+<div class="mrow"><p class="lbl">Sétimo dia</p><div class="chips"><button class="node" data-go="p11">Contemplação</button><span class="arr">→</span><button class="node" data-go="p12">Árvore da depressão</button><span class="arr">→</span><button class="node dec" data-go="p13">Capax Dei</button><span class="arr">→</span><button class="node dec" data-go="p14">Duas cadeiras</button><span class="arr">→</span><button class="node dec" data-go="p15">Anagogia</button></div></div>
+<div class="mrow"><p class="lbl">Exame</p><div class="chips"><button class="node" data-go="p16">Coisas que não existem</button><span class="arr">·</span><button class="node" data-go="p17">A mesma experiência</button><span class="arr">→</span><button class="node" data-go="p18">Mecânica de carro</button><span class="arr">→</span><button class="node" data-go="p19">Velocidade da vida</button></div></div>
+</div>
+<div class="foot"><span class="lbl">Laranja = compressão · azul = depressão e Deus</span><span class="code">2 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p3"><div class="poster">
+<div class="meta"><span>Física</span><span>3 / 21</span></div>
+<p class="h">Antes de mais nada é um conceito físico: uma falta de pressão</p>
+<div class="flow">
+<div class="box"><p class="lbl">Energia</p><p class="say">Energia na física é uma capacidade de gerar movimento ou capacidade de realizar trabalho</p><p class="src">anotação</p></div>
+<span class="arr">→</span>
+<div class="box"><p class="lbl">Força</p><p class="formula">F = m · a</p><p class="say">Uma força é o movimento de uma massa</p><p class="src">anotação</p></div>
+<span class="arr">→</span>
+<div class="box dec"><p class="lbl">Pressão</p><p class="formula">P = F / A</p><p class="say">Pressão = força realizada sobre uma área</p><p class="src">anotação</p></div>
+</div>
+<div class="g2">
+<div class="box soft"><p class="lbl">Várias palavras pra definir</p><p class="say big">Desânimo, cansaço, tibieza, preguiça</p><p class="src">anotação</p></div>
+<div class="box soft"><p class="say">Eu estou sem energia para lavar a louça</p><p class="say">Eu não tenho energia para realizar trabalho, para realizar movimento</p><p class="src">anotação</p></div>
+</div>
+<div class="box comp"><p class="say">Muitos problemas de depressão vêm de excesso de presenças</p><p class="say">acontece muito por excesso de presença – não ficar trocando nossa referência de presença a todo momento</p><p class="src">anotação</p></div>
+<div class="foot"><button class="go" data-go="p4">Liga com: órganon</button><button class="go" data-go="p8">Liga com: presença</button><span class="code">3 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p4"><div class="poster">
+<div class="meta"><span>Física</span><span>4 / 21</span></div>
+<p class="h">A energia muda de nome de acordo com o instrumento, o órganon em grego</p>
+<div class="g3">
+<div class="box"><p class="say big">Energia potencial gravitacional</p><p class="src">anotação</p></div>
+<div class="box"><p class="say big">Energia potencial elástica</p><p class="src">anotação</p></div>
+<div class="box comp"><p class="lbl">Órgão</p><p class="say big">Órgão = órganon em grego (instrumento)</p><p class="src">anotação</p></div>
+</div>
+<div class="box dec"><p class="say big">A descompressão é a não realização dos órgãos humanos no mundo (depressão = descompressão)</p><p class="src">anotação</p></div>
+<div class="box soft"><p class="say">Nos nossos órgãos, tudo precisa estar funcionando bem – as potências precisam estar se transformando em ato corretamente</p><p class="src">anotação</p></div>
+<div class="foot"><button class="go" data-go="p5">Liga com: potência e ato</button><span class="code">4 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p5"><div class="poster">
+<div class="meta"><span>Metafísica</span><span>5 / 21</span></div>
+<p class="h">Movimento = passagem do que pode ser, para aquilo que vai ser</p>
+<div class="flow">
+<div class="box comp"><p class="lbl">Potência</p><p class="say">“O que pode ser: eu posso olhar.”</p><p class="src">aula</p></div>
+<span class="arr">→</span>
+<div class="box"><p class="lbl">Movimento</p><p class="say">É a transformação, o deixar de ser e o vir a ser</p><p class="src">anotação</p></div>
+<span class="arr">→</span>
+<div class="box dec"><p class="lbl">Ato</p><p class="say">“Então você tem que olhar. Tem que transformar em ato no mundo.”</p><p class="src">aula</p></div>
+</div>
+<div class="g2">
+<div class="box soft"><p class="say">Uma coisa passa de uma potência para um ato, passar do que pode ser, para se atualizar, para ser o ato concreto no mundo</p><p class="src">anotação</p></div>
+<div class="box soft"><p class="say">Na metafísica, ela tem a estrutura global do movimento do mundo que Aristóteles chamou de amor, é a transformação, o deixar de ser e o vir a ser</p><p class="src">anotação</p></div>
+</div>
+<div class="foot"><button class="go" data-go="p6">Liga com: a mola</button><span class="code">5 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p6"><div class="poster">
+<div class="meta"><span>A mola</span><span>6 / 21</span></div>
+<div class="g2" style="align-items:stretch">
+<div style="display:flex;flex-direction:column;gap:14px">
+<p class="h">“Elas são a mesma mola”</p>
+<div class="box soft"><p class="say">“Que só pode acontecer por um movimento que não se realiza. Então, quando eu digo movimento, vocês entendem a passagem do que pode ser para aquilo que vai ser.”</p><p class="src">aula</p></div>
+<div class="seg" id="molaSeg">
+<button data-st="ato" aria-pressed="false">“Tem que transformar em ato”</button>
+<button data-st="comp" aria-pressed="true">“Tá chegando a hora!”</button>
+<button data-st="desc" aria-pressed="false">“Agora a potência caiu”</button>
+</div>
+<div class="box" id="molaBox"><p class="lbl" id="molaLbl"></p><p class="say" id="molaTxt"></p><p class="src" id="molaSrc"></p></div>
+</div>
+<div class="fig" id="molaFig" style="min-height:380px"></div>
+</div>
+<div class="box comp"><p class="say">Quando a potência acaba – não tem mais uma compressão da potência que quer virar ato – assim é a depressão</p><p class="src">anotação</p></div>
+<div class="foot"><button class="go" data-go="p7">Liga com: o passado</button><button class="go" data-go="p16">Liga com: sem compressão</button><span class="code">6 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p7"><div class="poster">
+<div class="meta"><span>A mola</span><span>7 / 21</span></div>
+<p class="h">“Ansiedade, angústia, é um olhar para o futuro e ver as coisas, não dominar a tragédia. Isso aí é uma balela, pô.”</p>
+<div class="box"><p class="say">“Vocês conseguem olhar para o passado e ver onde não teve domínio? Aí essa experiência do não domínio, da perda. Olha aí. Ela está te angustiando, percebe? A batida do teu coração aumenta.”</p><p class="src">aula</p></div>
+<div class="box comp"><p class="say big">“Ansiedade e depressão é um fenômeno de pressão, um fenômeno físico e metafísico, como tudo que existe, daquilo que não realiza o movimento do que tem que ser para aquilo que é. Ponto.”</p><p class="src">aula</p></div>
+<div class="g2">
+<div class="box soft"><p class="say">A experiência do não domínio, não realização do movimento daquilo que é para o que deveria ser</p><p class="src">anotação</p></div>
+<div class="box soft"><p class="say">“Se for desde olhar até máquina de lavar quebrada, ou a ausência das presenças.”</p><p class="src">aula</p></div>
+</div>
+<div class="g2">
+<div class="box comp"><p class="lbl">Angústia</p><p class="say">Na angústia, você tenta, tenta, tenta, mas não consegue realizar o movimento. Isso é ansiedade: não conseguir realizar o movimento, tentando, tentando, tentando e não conseguindo realizar o movimento, não conseguindo dominar.</p><p class="src">anotação</p></div>
+<div class="box dec"><p class="lbl">Depressão</p><p class="say">Na depressão, você não tem força para transformar potência em ato, ou a potência acaba. Por isso, você também não consegue transformar ela em ato e não tem outra potência para colocar no lugar para renovar essa transformação.</p><p class="src">anotação</p></div>
+</div>
+<div class="foot"><button class="go" data-go="p6">Liga com: a mola</button><button class="go" data-go="p18">Liga com: o exame</button><span class="code">7 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p8"><div class="poster">
+<div class="meta"><span>Presença</span><span>8 / 21</span></div>
+<p class="h">“Isso é a falta da bola do meio”</p>
+<div class="box soft"><p class="say big">“A bola do meio. Que não existe para se relacionar com os sentidos humanos. Isso é o amigo que você não tem. Isso é o trabalho que você não tem. Isso é o companheiro que você procura e não tem.”</p><p class="src">aula</p></div>
+<div class="g2">
+<div class="box comp"><p class="lbl">Sem a bola do meio</p><p class="say">“O fenômeno interior de uma angústia profunda, seguida da pessoa espraiada e jogada no chão, numa depressão profunda.”</p><p class="src">aula</p></div>
+<div class="box comp"><p class="lbl">A câmara sem som</p><p class="say">“O olhar se angustia se ele não tiver imagem para ver.” “E o homem está num lugar sem o som, e o órgão geme de dor, pô.”</p><p class="src">aula</p></div>
+</div>
+<div class="foot"><button class="go" data-go="p13">Liga com: capax Dei</button><button class="go" data-go="p16">Liga com: a sala escura</button><span class="code">8 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p9"><div class="poster">
+<div class="meta"><span>Presença</span><span>9 / 21</span></div>
+<p class="h">“Nós, que na presença das coisas e das pessoas, temos a vocação de dominar o mundo”</p>
+<div class="g3">
+<div class="box"><p class="lbl">Personagem</p><p class="say">“o personagem no mundo, pelo modo do amor, de se relacionar, de um se transformar no outro.”</p><p class="src">aula</p></div>
+<div class="box"><p class="lbl">Crítico</p><p class="say">“Como o crítico no mundo, pelo modo de conhecer profundamente e ser profundamente conhecido.”</p><p class="src">aula</p></div>
+<div class="box"><p class="lbl">Roteirista</p><p class="say">“Como o roteirista no mundo, de planejar a vida futura com aquela pessoa, com aquela coisa, com aquele trabalho.”</p><p class="src">aula</p></div>
+</div>
+<div class="g2">
+<div class="box soft"><p class="lbl">Crítico sem amigo</p><p class="say">“uma pessoa que tem essas experiências e não tem um amigo no mundo para contar, para conhecer e ser profundamente conhecido, é óbvio que essa pessoa, no carnaval, ela vai querer, essa mulher vai querer sair seminua na rua. Esse homem vai querer malhar para sair musculoso. Porque ele precisa ser visto profundamente, pô.”</p><p class="src">aula</p></div>
+<div class="box comp"><p class="say">Cada uma das 3 pessoas é um órgão e tem uma potência que precisa virar ato → existe uma compressão e uma descompressão em cada uma das 3 pessoas</p><p class="src">anotação</p></div>
+</div>
+<div class="foot"><button class="go" data-go="p10">Liga com: pós-parto</button><button class="go" data-go="p19">Liga com: “ai de mim”</button><span class="code">9 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p10"><div class="poster">
+<div class="meta"><span>Presença</span><span>10 / 21</span></div>
+<p class="h">“Então, eu falei para vocês, um pós-parto, por exemplo”</p>
+<div class="flow">
+<div class="box"><p class="lbl">1 · Personagem</p><p class="say">“Desculpa, primeiro no personagem. Por quê? Porque a mulher, ela acabou de parir um filho. Então, o personagem, ele teve um puta de um movimento de potência e ato.”</p><p class="src">aula</p></div>
+<span class="arr">→</span>
+<div class="box"><p class="lbl">2 · Crítico</p><p class="say">“Eu vou lá no crítico para saber as coisas que ela pensa, com o conhecimento que ela tem sobre isso”</p><p class="src">aula</p></div>
+<span class="arr">→</span>
+<div class="box"><p class="lbl">3 · Roteirista</p><p class="say">“e depois eu vou no roteiro de vida. O que ela pensa sobre o amanhã.”</p><p class="src">aula</p></div>
+</div>
+<div class="g2">
+<div class="box soft"><p class="lbl">Fernanda grávida</p><p class="say">“Ela está contando assim, ó: ‘Professor, a potência está virando ato. Existe um movimento no mundo.’”</p><p class="src">aula</p></div>
+<div class="box soft"><p class="lbl">A vida é grave</p><p class="say">“Então, é óbvio que atrai a gente a vida grávida e a vida sendo perdida. Ou se não faz esse movimento, é porque a gente está ficando deprimido. A gente está ficando descomprimido. A gente está perdendo a pressão.”</p><p class="src">aula</p></div>
+</div>
+<div class="foot"><button class="go" data-go="p11">Liga com: o sétimo dia</button><span class="code">10 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p11"><div class="poster">
+<div class="meta"><span>Sétimo dia</span><span>11 / 21</span></div>
+<p class="h">“E aí existe um sétimo dia, que é o da contemplação”</p>
+<div class="cal" id="cal">
+<button class="day" data-d="0" aria-pressed="false"><span class="num">1–6</span><span class="lbl">“desses 6 passos”</span></button>
+<button class="day" data-d="1" aria-pressed="true"><span class="num">7</span><span class="lbl">“o da contemplação”</span></button>
+<button class="day" data-d="2" aria-pressed="false"><span class="num">8</span><span class="lbl">“o dia seguinte”</span></button>
+</div>
+<div class="box" id="calBox"><p class="say big" id="calTxt"></p><p class="src">aula</p></div>
+<div class="box soft"><p class="say">O 7º dia é a obra realizada, e eu preciso sempre buscar a próxima potência que virá a ser ato</p><p class="src">anotação</p></div>
+<div class="foot"><button class="go" data-go="p12">Liga com: árvore da depressão</button><span class="code">11 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p12"><div class="poster">
+<div class="meta"><span>Sétimo dia</span><span>12 / 21</span></div>
+<p class="h">“Ou vocês têm uma obra que vai durar 6 dias aqui e o sétimo dia não é nessa vida, ou o sétimo dia vai ser a origem da depressão de vocês.”</p>
+<div class="g2">
+<div class="box"><p class="lbl">Pós-parto</p><p class="say">“Agora olha para a mulher que balizou toda a sua vida para o nascimento do filho e que quando ele nasce, o sétimo dia, né, a obra está pronta, o filho está no mundo.”</p><p class="src">aula</p></div>
+<div class="box"><p class="lbl">Ninho vazio</p><p class="say">“Olha a síndrome do ninho vazio. Você baliza a sua vida pelo filho.” “Ela não sabe mais o que fazer. Não tem mais movimento da vida humana.”</p><p class="src">aula</p></div>
+<div class="box"><p class="lbl">Reserva</p><p class="say">“É por isso que eu atendo o militar que foi para a reserva e acabou a obra das forças armadas. Aí ele não sabe mais o que fazer.”</p><p class="src">aula</p></div>
+<div class="box"><p class="lbl">Milionário</p><p class="say">“É por isso que você atende o milionário, o bilionário, que não sabe mais o que fazer.”</p><p class="src">aula</p></div>
+</div>
+<div class="g2">
+<div class="box comp"><p class="say">“parem com essa babaquice de achar que vocês vão achar uma obra humana nessa terra que vai cessar o movimento do coração de vocês, porque vocês estão plantando árvore da depressão.”</p><p class="src">aula</p></div>
+<div class="box dec"><p class="say">“O sétimo dia é o dia do Senhor, é o domingo. Ele não é desse mundo.” “para que a gente possa colocar o nosso coração lá no alto, né? Sursum corda.”</p><p class="src">aula</p></div>
+</div>
+<div class="g2">
+<div class="box soft"><p class="say">uma forma de nunca sofrer com isso é que o nosso sonho de 7º dia é ir para o céu (≠ aqui na terra)</p><p class="src">anotação</p></div>
+<div class="box soft"><p class="say">não construir a obra do 7º dia em cima de coisas que vão acabar – nós não vamos achar uma obra em que o 7º dia não seja o início da nossa depressão</p><p class="src">anotação</p></div>
+</div>
+<div class="foot"><button class="go" data-go="p14">Liga com: duas cadeiras</button><span class="code">12 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p13"><div class="poster">
+<div class="meta"><span>Deus</span><span>13 / 21</span></div>
+<p class="h">“Que é capaz de Deus, que nasceu só para Deus”</p>
+<div class="g2">
+<div class="box"><p class="lbl">O ouvido</p><p class="say">“Imaginem a angústia profunda que não sabe ser falada. Das pessoas que estão na câmara e que elas não ouvem a palavra, sendo que elas têm um órgão que nasceu para ouvir.”</p><p class="src">aula</p></div>
+<div class="box dec"><p class="lbl">O espírito</p><p class="say">“Faz agora a analogia da angústia profunda da pessoa que não tem o Deus com aquele órgão que o catecismo diz que é capax Dei, né? Que é capaz de Deus, que nasceu só para Deus. O que a gente pode chamar de espírito.”</p><p class="src">aula</p></div>
+</div>
+<div class="box soft"><p class="lbl">Santo Agostinho</p><p class="say big">“Senhor, fizeste-nos para ti e o nosso coração não descansa.” “Ele não para de se angustiar nunca, porque a pressão dele, a energia dele é te encontrar, pô.”</p><p class="src">aula</p></div>
+<div class="g2">
+<div class="box comp"><p class="say">É uma angústia profunda a que as pessoas que não possuem Deus têm. Elas não realizam o movimento do coração</p><p class="src">anotação</p></div>
+<div class="box soft"><p class="say">Nós que temos a vocação de dominar o mundo, no final da vida vamos ter que pedir ajuda para dominar a morte</p><p class="src">anotação</p></div>
+</div>
+<div class="foot"><button class="go" data-go="p8">Liga com: bola do meio</button><button class="go" data-go="p14">Liga com: duas cadeiras</button><span class="code">13 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p14"><div class="poster">
+<div class="meta"><span>Deus</span><span>14 / 21</span></div>
+<p class="h">“Uma cadeira onde só eu posso sentar, Diego, e uma cadeira onde só Deus pode sentar”</p>
+<div class="stands" id="stands"></div>
+<div class="g2" style="align-items:start">
+<div class="seg" id="seatSeg">
+<button data-s="deus" aria-pressed="true">“Só Deus pode sentar”</button>
+<button data-s="vazia" aria-pressed="false">“Se não tiver ninguém sentado”</button>
+<button data-s="menor" aria-pressed="false">“Alguém sentado no lugar de Deus”</button>
+</div>
+<div class="box" id="seatBox"><p class="say" id="seatTxt"></p><p class="src">aula</p></div>
+</div>
+<div class="box soft"><p class="say">na consciência existem 2 cadeiras: uma que só eu e outra que só Deus pode encontrar/ocupar – o 7º dia não é pra gente aqui deste mundo</p><p class="src">anotação</p></div>
+<div class="foot"><button class="go" data-go="p12">Liga com: o sétimo dia</button><span class="code">14 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p15"><div class="poster">
+<div class="meta"><span>Deus</span><span>15 / 21</span></div>
+<p class="h">“Anagogé, o que nos ensina a ir para o alto”</p>
+<div class="box soft"><p class="say big">“interpretar a criação do mundo por anagogia, anagogé, a linguagem anagógica. Gogué como em pedagogia, pedagogé, um ensino e um aprendizado. E ana, num sentido de movimento de baixo para cima. Kata, o movimento grego de cima para baixo.”</p><p class="src">aula</p></div>
+<div class="g2">
+<div class="box dec"><p class="say">“a gente no mundo vai chegar muito próximo de Deus sempre por analogias.” “A gente conhece Deus por analogia. Sem analogia, a gente entra no mundo imaterial, no mundo psíquico, todo desordenado.”</p><p class="src">aula</p></div>
+<div class="box"><p class="say">“Aquela fraqueza de São Tomé. Para eu acreditar mais, eu preciso tocar, né? Tocar na carne.”</p><p class="src">aula</p></div>
+</div>
+<div class="g2">
+<div class="box soft"><p class="say">tudo que temos nesta vida material tem cheiro de morte – essas potências precisam ser realizadas, pois conhecemos a Deus por analogia</p><p class="src">anotação</p></div>
+<div class="box comp"><p class="lbl">Freud</p><p class="say">“de quem realiza os movimentos de realizar todas as pulsões, as energias, vem a tal da pulsão do Thanatos, a pulsão de morte em grego.”</p><p class="src">aula</p></div>
+</div>
+<div class="foot"><button class="go" data-go="p3">Liga com: física</button><span class="code">15 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p16"><div class="poster">
+<div class="meta"><span>Exame</span><span>16 / 21</span></div>
+<p class="h">“Só que a depressão, ela também acontece pelas coisas que não existem”</p>
+<div class="box soft"><p class="say">“E aí a depressão, ela é um pouco mais traiçoeira. Por quê? Porque a depressão, ela acontece por coisas que estão presentes na vida de vocês.”</p><p class="src">aula</p></div>
+<div class="g2">
+<div class="box dec"><p class="lbl">Potenciais não realizados</p><p class="say">“Então vocês vão olhar para a vida das pessoas e vocês vão perceber que existem potenciais não realizados, que não viram atos, que não causam esse movimento no mundo que tem que causar.”</p><p class="src">aula</p></div>
+<div class="box dec"><p class="lbl">A sala escura</p><p class="say">“Ou vocês vão ver que nós temos o olho, ele está funcionando, mas a sala está toda escura. Não tem com quem a gente se relacionar. Não tem luz. Não tem imagem para o meu olho olhar.”</p><p class="src">aula</p></div>
+</div>
+<div class="box comp"><p class="lbl">Sem compressão antes</p><p class="say">“Não é toda depressão que é precedida de uma compressão, não. Tem depressão que, por ausência de órgãos, só vem a falta de pressão.” “É um poder que ela não tem mais, você entende? Não dá mais. Isso aí já era. Passou.”</p><p class="src">aula</p></div>
+<div class="foot"><button class="go" data-go="p8">Liga com: bola do meio</button><button class="go" data-go="p6">Liga com: a mola</button><span class="code">16 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p17"><div class="poster">
+<div class="meta"><span>Exame</span><span>17 / 21</span></div>
+<p class="h">“A gente está falando da mesma experiência, de uma ausência de um movimento”</p>
+<div class="spec">
+<div style="background:#EEF3F9">pequeno desânimo</div>
+<div style="background:#DCE6F1">uma tristezazinha</div>
+<div style="background:#C3D4E8">uma falta de energia</div>
+<div style="background:#A6BFDC">uma tibieza</div>
+<div style="background:#3E6C9C;color:#fff">uma depressão</div>
+<div style="background:#1F3F63;color:#fff">uma vontade de tirar a própria vida</div>
+</div>
+<div class="box soft"><p class="say big">“Eu estou só seguindo um caminho natural para vocês, para vocês perceberem quando vocês falam assim, ó: pequeno desânimo, uma tristezazinha, uma falta de energia, uma tibieza, uma depressão, uma vontade de tirar a própria vida. A gente está falando da mesma experiência, de uma ausência de um movimento.”</p><p class="src">aula</p></div>
+<div class="foot"><button class="go" data-go="p3">Liga com: “desânimo, cansaço, tibieza, preguiça”</button><span class="code">17 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p18"><div class="poster">
+<div class="meta"><span>Exame</span><span>18 / 21</span></div>
+<p class="h">“Isso vira uma estrutura mecânica de carro”</p>
+<div class="g2">
+<div class="box soft"><p class="lbl">O carro</p><p class="say">“O carro tem ignição? Tem ignição. Tem combustível? Tem combustível. Está tudo funcionando certinho?”</p><p class="src">aula</p></div>
+<div class="box">
+<p class="lbl">“a gente olha olhando…”</p>
+<label class="chk"><input type="checkbox" id="e1"> “as três pessoas”</label>
+<label class="chk"><input type="checkbox" id="e2"> “e cada órgão dessas pessoas”</label>
+<label class="chk"><input type="checkbox" id="e3"> “e cada movimento da vida humana”</label>
+<label class="chk"><input type="checkbox" id="e4"> “e a presença da bola do meio”</label>
+<p class="say" id="examOut" style="font-weight:600;color:var(--dec)"></p>
+</div>
+</div>
+<div class="g2">
+<div class="box soft"><p class="say">ir no passado pode te angustiar (ansiedade) – todos os movimentos das 3 pessoas pode gerar compressão e depressão – olhar os movimentos que precisam ser realizados e se as bolas do meio estão presentes</p><p class="src">anotação</p></div>
+<div class="box comp"><p class="lbl">CID e DSM</p><p class="say">“Nem tem definição de o que é a personalidade humana.” “TAG, transtorno de ansiedade generalizada. O nome técnico disso tinha que ser transtorno de compressão total.”</p><p class="src">aula</p></div>
+</div>
+<div class="foot"><button class="go" data-go="p9">Liga com: três pessoas</button><button class="go" data-go="p7">Liga com: o passado</button><span class="code">18 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p19"><div class="poster">
+<div class="meta"><span>Exame</span><span>19 / 21</span></div>
+<p class="h">“O pessoal não sabe a velocidade da vida”</p>
+<div class="g2">
+<div class="box comp"><p class="say">“E vocês nunca têm o movimento completo da personalidade. Nunca têm, pô. Depressão.” “Porque tem uma parte da personalidade, uma parte do teu corpo que você não malha. Você está com um trapézio gigante e tua perninha é de frango. Vai dar problema.”</p><p class="src">aula</p></div>
+<div class="box dec"><p class="say">“Aí eu pegava, anotava o nome de cinco amigos. Eu falava assim: ‘Cara, isso aqui, essa aula, eu vou explicá-la para cinco amigos. Eu vou tentar ajudar cinco pessoas.’”</p><p class="src">aula</p></div>
+</div>
+<div class="box soft"><p class="say big">“O nosso potencial, ele tem que virar ato. A vocação da verdade é se encarnar no mundo. Se você aprendeu certas coisas, você vai ter que ver o gosto, o olhar, o cheiro e tocar nessa verdade no mundo, pô. Senão, é angústia profunda e depressão profunda.”</p><p class="src">aula</p></div>
+<div class="box"><p class="say">ai de mim se eu não contar o que eu tenho visto e ouvido</p><p class="src">anotação</p></div>
+<div class="foot"><button class="go" data-go="p9">Liga com: o crítico</button><span class="code">19 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p20"><div class="poster">
+<div class="meta"><span>Revisão · complete a frase</span><span id="score">0 sabia · 0 rever</span></div>
+<p class="h">Complete a frase</p>
+<button class="card" id="card" aria-live="polite"><span class="lbl" id="cardN"></span><span class="q" id="cardQ"></span><span class="a" id="cardA" hidden></span><span class="hint" id="cardH">Toque para ver a palavra</span></button>
+<div class="seg"><button id="bPrev">← Anterior</button><button id="bSabia">Sabia</button><button id="bRever">Rever</button><button id="bNext">Próxima →</button><button id="bGo">Ir ao cartão</button><button id="bReset">Recomeçar</button></div>
+<div class="foot"><span class="lbl">Frases literais, com uma palavra escondida</span><span class="code">20 / 21</span></div>
+</div></section>
+
+<section class="slide" id="p21"><div class="poster">
+<div class="meta"><span>Síntese</span><span>21 / 21</span></div>
+<p class="h">“Ou seja, todos os movimentos da personalidade humana com bola do meio, eles são potenciais causas de compressão e depressão. É assim que se acha.”</p>
+<div class="chain">
+<button class="go" data-go="p3">Pressão</button><i>→</i><button class="go" data-go="p4">Órganon</button><i>→</i><button class="go" data-go="p5">Potência e ato</button><i>→</i><button class="go c" data-go="p6">Compressão</button><i>⇄</i><button class="go" data-go="p6">Depressão</button><i>·</i><button class="go" data-go="p8">Bola do meio</button><i>·</i><button class="go" data-go="p9">Três pessoas</button><i>→</i><button class="go" data-go="p11">Sétimo dia</button><i>→</i><button class="go" data-go="p13">Capax Dei</button><i>→</i><button class="go" data-go="p14">Duas cadeiras</button><i>→</i><button class="go" data-go="p15">Anagogia</button><i>→</i><button class="go" data-go="p19">Velocidade da vida</button>
+</div>
+<div class="box soft"><p class="say big">“Compressão e depressão, tá? Dominar essa estrutura e os movimentos te dá uma certa tranquilidade, né?”</p><p class="src">aula</p></div>
+<div class="foot"><span class="lbl">Siga a corrente e conte a aula de memória</span><span class="code">21 / 21</span></div>
+</div></section>
+
+</main>
+
+<nav class="nav">
+<button class="nb" id="prev" aria-label="Anterior">← Anterior</button>
+<span class="count" id="count">1 / 21</span>
+<button class="nb" id="next" aria-label="Próximo">Próximo →</button>
+</nav>
+
+<script>
+{
+const deck=document.getElementById('deck');
+const slides=[...deck.querySelectorAll('.slide')];
+const N=slides.length;
+const idxOf=id=>slides.findIndex(s=>s.id===id);
+slides.forEach((s,i)=>s.querySelectorAll('.code,.meta span').forEach(el=>{if(/^\d+ \/ \d+$/.test(el.textContent.trim()))el.textContent=(i+1)+' / '+N}));
+let cur=0;
+function go(i,smooth=true){i=Math.max(0,Math.min(N-1,i));cur=i;deck.scrollTo({left:i*deck.clientWidth,behavior:smooth?'smooth':'auto'});}
+function sync(){const i=Math.round(deck.scrollLeft/Math.max(1,deck.clientWidth));cur=i;document.getElementById('count').textContent=(i+1)+' / '+N;document.getElementById('progbar').style.width=((i+1)/N*100)+'%';try{history.replaceState(null,'','#'+slides[i].id)}catch(e){}}
+let t;deck.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(sync,60)});
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){const i=idxOf(b.dataset.go);if(i>=0)go(i)}});
+const ro=new ResizeObserver(()=>go(cur,false));ro.observe(deck);
+
+const colorOf=sel=>{const el=document.querySelector(sel);return el?getComputedStyle(el).color:getComputedStyle(document.body).color};
+function spring(st){
+const ink=getComputedStyle(document.body).color;
+const C={ato:{top:90,col:ink,coils:7,dash:''},comp:{top:215,col:colorOf('.box.comp .lbl'),coils:10,dash:''},desc:{top:330,col:colorOf('.box.dec .lbl'),coils:5,dash:'3 12'}}[st];
+const y0=C.top+20,y1=392,n=C.coils*2;let pts=[];
+for(let i=0;i<=n;i++){const y=y0+(y1-y0)*i/n;const x=(i===0||i===n)?160:(i%2?95:225);pts.push(x+','+y.toFixed(1))}
+let s='<svg viewBox="0 0 320 420" preserveAspectRatio="xMidYMid meet" aria-hidden="true">';
+s+='<rect x="50" y="392" width="220" height="12" rx="4" fill="'+ink+'"/>';
+s+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="'+C.col+'" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="'+C.dash+'"/>';
+const rot=st==='desc'?' transform="rotate(7 160 '+(C.top+8)+')"':'';
+s+='<rect x="65" y="'+C.top+'" width="190" height="14" rx="4" fill="'+ink+'"'+rot+'/>';
+if(st==='comp'){[120,200].forEach(x=>{s+='<path d="M'+x+' '+(C.top-110)+' L'+x+' '+(C.top-18)+' M'+(x-14)+' '+(C.top-34)+' L'+x+' '+(C.top-14)+' L'+(x+14)+' '+(C.top-34)+'" fill="none" stroke="'+C.col+'" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'})}
+if(st==='ato'){s+='<path d="M160 72 L160 22 M146 38 L160 20 L174 38" fill="none" stroke="'+ink+'" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'}
+return s+'</svg>';
+}
+const MOLA={
+ato:['Movimento','“O que pode ser: eu posso olhar. Então você tem que olhar. Tem que transformar em ato no mundo.”',''],
+comp:['Compressão','“Vocês têm que ver as mulheres entre 35 e 45, sem a presença do homem para realizar esse movimento. Como é que elas ficam? Com uma angústia profunda, porque é uma força que está falando: ‘Tá chegando a hora!’”',' comp'],
+desc:['Depressão','“A angústia, a compressão toda, o potencial de realizar ato, acabou. Você não pode mais olhar. Você ficou cego.” “Agora não tem mais uma compressão da potência que quer virar ato. Agora a potência caiu.” “A energia, a capacidade de gerar movimento, começou a deixar de gerar movimento. Aí você deita no sofá.”',' dec']};
+function setMola(st){const m=MOLA[st];document.getElementById('molaBox').className='box'+m[2];document.getElementById('molaLbl').textContent=m[0];document.getElementById('molaTxt').textContent=m[1];document.getElementById('molaSrc').textContent='aula';document.getElementById('molaFig').innerHTML=spring(st);document.querySelectorAll('#molaSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.st===st))}
+document.querySelectorAll('#molaSeg button').forEach(b=>b.onclick=()=>setMola(b.dataset.st));
+setMola('comp');
+document.getElementById('coverSpring').innerHTML=spring('comp');
+
+const CAL=['“aquele caminho que eu faço da verdade no mundo, dela subir com responsabilidade, passando para o crítico, pela lógica para o roteirista, a verossimilhança, a probabilidade, e a obra, depois desses 6 dias, desses 6 passos que eu faço”','“A obra dos 6 dias das 3 pessoas, ela está completa. E aí existe um sétimo dia, que é o da contemplação.” “Toma esse café no sétimo dia e veja a criação pronta e sinta a paz do homem que realizou a obra.”','“O que acontece no dia seguinte? O seu sonho está morto.” “Agora eu preciso realizar de novo o próximo movimento do mundo, a próxima potência que vira ato.”'];
+function setDay(d){document.getElementById('calTxt').textContent=CAL[d];document.querySelectorAll('#cal .day').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.d===d))}
+document.querySelectorAll('#cal .day').forEach(b=>b.onclick=()=>setDay(+b.dataset.d));
+setDay(1);
+
+document.getElementById('stands').innerHTML=Array.from({length:12},(_,i)=>i===4?'<div class="seat eu">Eu</div>':i===7?'<div class="seat deus" id="seatDeus">Deus</div>':'<div class="seat"></div>').join('');
+const SEAT={deus:['Deus','“Mas quem acredita em Deus consegue ver domínio nessas experiências.”',' dec'],vazia:['','“A nossa vida vira um inferno. Se não tiver ninguém sentado naquela cadeira olhando para a gente, que angústia profunda, seguida de uma depressão profunda.”',' soft'],menor:['Dinheiro','“Ou se tiver alguém sentado no lugar de Deus, que não tenha força para dominar tudo que a gente tem para dominar nessa vida.” “É feito através do dinheiro, através de uma pessoa que você acha que vai encontrar, através da maternidade, através de comprar o carro.” “Vai dar problema.”',' comp']};
+function setSeat(k){const s=document.getElementById('seatDeus');s.textContent=SEAT[k][0];s.className='seat deus'+(k==='deus'?'':' '+k);document.getElementById('seatTxt').textContent=SEAT[k][1];document.getElementById('seatBox').className='box'+SEAT[k][2];document.querySelectorAll('#seatSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===k))}
+document.querySelectorAll('#seatSeg button').forEach(b=>b.onclick=()=>setSeat(b.dataset.s));
+setSeat('deus');
+
+const ex=['e1','e2','e3','e4'].map(id=>document.getElementById(id));
+function exam(){const n=ex.filter(x=>x.checked).length;document.getElementById('examOut').textContent=n<4?'':'“a gente acha qual que é a compressão e qual que é a depressão e ajusta.”'}
+ex.forEach(x=>x.onchange=exam);exam();
+
+const Q=[
+['Antes de mais nada é um conceito físico: uma falta de ____','pressão','anotação','p3'],
+['Energia na física é uma capacidade de gerar ____ ou capacidade de realizar trabalho','movimento','anotação','p3'],
+['A energia muda de nome de acordo com o instrumento, o ____ em grego','órganon','anotação','p4'],
+['Uma coisa passa de uma ____ para um ato, passar do que pode ser, para se atualizar, para ser o ato concreto no mundo','potência','anotação','p5'],
+['“a ansiedade e a depressão, elas são a mesma ____”','mola','aula','p6'],
+['Quando a potência acaba – não tem mais uma ____ da potência que quer virar ato – assim é a depressão','compressão','anotação','p6'],
+['“Isso é a falta da ____ do meio”','bola','aula','p8'],
+['“Como o crítico no mundo, pelo modo de conhecer profundamente e ser profundamente ____”','conhecido','aula','p9'],
+['“E aí existe um sétimo dia, que é o da ____”','contemplação','aula','p11'],
+['“O que acontece no dia seguinte? O seu sonho está ____”','morto','aula','p11'],
+['“porque vocês estão plantando árvore da ____”','depressão','aula','p12'],
+['“aquele órgão que o catecismo diz que é capax Dei, né? Que é capaz de Deus, que nasceu só para ____”','Deus','aula','p13'],
+['“A gente conhece Deus por ____”','analogia','aula','p15'],
+['“Só que a depressão, ela também acontece pelas coisas que não ____”','existem','aula','p16'],
+['“O nome técnico disso tinha que ser transtorno de ____ total”','compressão','aula','p18'],
+['“A vocação da verdade é se ____ no mundo”','encarnar','aula','p19']];
+let qi=0,open=false,res={};
+function card(){const q=Q[qi];document.getElementById('cardN').textContent=(qi+1)+' de '+Q.length+' · '+q[2]+(res[qi]?' · '+res[qi]:'');document.getElementById('cardQ').textContent=q[0];const a=document.getElementById('cardA');a.textContent=q[1];a.hidden=!open;document.getElementById('cardH').textContent=open?'Marque se sabia':'Toque para ver a palavra';const v=Object.values(res);document.getElementById('score').textContent=v.filter(x=>x==='sabia').length+' sabia · '+v.filter(x=>x==='rever').length+' rever'}
+const mv=d=>{qi=(qi+d+Q.length)%Q.length;open=false;card()};
+document.getElementById('card').onclick=()=>{open=!open;card()};
+document.getElementById('bNext').onclick=()=>mv(1);
+document.getElementById('bPrev').onclick=()=>mv(-1);
+document.getElementById('bSabia').onclick=()=>{res[qi]='sabia';mv(1)};
+document.getElementById('bRever').onclick=()=>{res[qi]='rever';mv(1)};
+document.getElementById('bReset').onclick=()=>{res={};qi=0;open=false;card()};
+document.getElementById('bGo').onclick=()=>go(idxOf(Q[qi][3]));
+card();
+
+const start=idxOf(location.hash.slice(1));
+requestAnimationFrame(()=>{if(start>0)go(start,false);sync()});
+}
+</script>
+
+</body></html>
