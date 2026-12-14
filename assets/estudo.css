@@ -83,3 +83,9 @@ footer{font-size:14px;color:var(--soft)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .quotes .nota{display:block;margin-top:10px;font:600 15px/1.4 Figtree,sans-serif;color:var(--accT)}
 .quotes cite a{color:inherit}
+.md{max-width:52em;font-size:16.5px}
+.md h1,.md h2,.md h3,.md h4,.md h5,.md h6{font:600 18px/1.3 Figtree,sans-serif;margin:22px 0 8px;color:var(--accT)}
+.md h2,.md h3{font:400 22px/1.2 Marcellus,Georgia,serif}
+.md p{margin:8px 0}.md ul,.md ol{margin:6px 0;padding-left:1.4em}.md li{margin:4px 0}
+.md blockquote{margin:10px 0;padding:8px 14px;border-left:4px solid var(--acc);background:var(--acc2);border-radius:0 6px 6px 0}
+.md a{color:var(--accT)}.md table{border-collapse:collapse}.md td,.md th{border:1px solid var(--line,#ddd);padding:4px 8px}

@@ -12,6 +12,7 @@ const li=x=>{
 const col=c=>`<div><h5>${m(c.h)}</h5><ul class="pts">${c.items.map(li).join('')}</ul></div>`;
 const more=list=>list&&list.length?`<details class="more"><summary>Entender melhor ${F}</summary>${list.map(x=>`<p><b>${m(x[0])}</b>${m(x[1])}</p>`).join('')}</details>`:'';
 const period=p=>`<article class="period"${p.id?` id="${p.id}"`:''}>${p.when?`<span class="when">${m(p.when)}</span>`:''}${p.t?`<h3>${m(p.t)}</h3>`:''}
+  ${p.html?`<div class="md">${p.html}</div>`:''}
   ${p.cols?`<div class="cols${p.cols.length===1?' one':p.cols.length===3?' three':''}">${p.cols.map(col).join('')}</div>`:''}
   ${p.quotes?`<div class="quotes">${p.quotes.map(q=>`<blockquote>${m(q[0])}${q[1]?`<cite>${m(q[1])}</cite>`:''}</blockquote>`).join('')}</div>`:''}
   ${p.qa?`<div class="qa">${p.qa.map(q=>`<details><summary>${m(q[0])}</summary><p>${m(q[1])}</p></details>`).join('')}</div>`:''}
