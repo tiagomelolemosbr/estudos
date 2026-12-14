@@ -23,6 +23,8 @@ a{color:var(--lapis)}
 nav.scroll{position:sticky;top:0;z-index:5;background:#1b1512;display:flex;gap:4px;padding:8px max(5vw,16px);white-space:nowrap;overflow-x:auto}
 nav.scroll a{color:#fbe6db;text-decoration:none;padding:8px 12px;border-radius:6px;font-size:15px;flex:none}
 nav.scroll a:hover,nav.scroll a:focus-visible{background:#3a2e27;outline:none}
+nav.scroll a.home{background:#fbe6db;color:#1b1512;font-weight:700;margin-right:8px}
+nav.scroll a.home:hover,nav.scroll a.home:focus-visible{background:#fff}
 .key{font-size:15px;color:var(--soft);margin:0 0 6px}
 .chip{display:inline-block;font-size:12.5px;font-weight:700;color:light-dark(#fff,#0e1a33);background:var(--lapis);border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:1px;white-space:nowrap}
 .doubt{display:inline-block;font-size:12.5px;font-weight:700;color:#1b1512;background:#f2c14e;border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:1px;white-space:nowrap}
@@ -52,6 +54,7 @@ nav.scroll a:hover,nav.scroll a:focus-visible{background:#3a2e27;outline:none}
 .period .when{color:var(--accT);font-weight:700;font-size:15px}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);margin-top:18px}
 .cols.one{grid-template-columns:minmax(0,1fr)}
+.cols.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .cols h5{font:700 15px/1.3 Figtree,sans-serif;margin:0 0 8px;color:var(--accT)}
 ul.pts{margin:0;padding-left:20px}
 ul.pts li{margin:0 0 8px}
@@ -76,5 +79,5 @@ ul.pts ul{margin:6px 0 0;padding-left:18px}
 .links a span{font-size:14.5px;color:var(--soft)}
 .doubts li{margin-bottom:10px}
 footer{font-size:14px;color:var(--soft)}
-@media(max-width:760px){.hero .wrap,.cols{grid-template-columns:minmax(0,1fr)}.big{display:none}.step{padding-right:0;padding-bottom:34px}.step::after{content:"↓";right:auto;left:50%;top:auto;bottom:2px}}
+@media(max-width:760px){.hero .wrap,.cols,.cols.three{grid-template-columns:minmax(0,1fr)}.big{display:none}.step{padding-right:0;padding-bottom:34px}.step::after{content:"↓";right:auto;left:50%;top:auto;bottom:2px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -36,6 +36,14 @@ a{color:var(--lapis)}
 nav.scroll{position:sticky;top:0;z-index:5;background:#1b1512;display:flex;gap:4px;padding:8px max(5vw,16px);white-space:nowrap;overflow-x:auto}
 nav.scroll a{color:#fbe6db;text-decoration:none;padding:8px 12px;border-radius:6px;font-size:15px;flex:none}
 nav.scroll a:hover,nav.scroll a:focus-visible{background:#3a2e27;outline:none}
+nav.scroll a.home{background:#fbe6db;color:#1b1512;font-weight:700;margin-right:8px}
+nav.scroll a.home:hover,nav.scroll a.home:focus-visible{background:#fff}
+.gal img{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(15,10,8,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:82vh;object-fit:contain;border-radius:4px}
+.lb p{color:#fbe6db;margin:12px 0 0;text-align:center;max-width:46em;font-size:16px}
+.lb button{position:absolute;top:12px;right:16px;background:#fbe6db;color:#1b1512;border:0;border-radius:6px;font:700 16px Figtree,sans-serif;padding:8px 14px;cursor:pointer}
 .key{font-size:15px;color:var(--soft);margin:0 0 6px}
 .chip{display:inline-block;font-size:12.5px;font-weight:700;color:#fff;background:var(--lapis);border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:1px}
 :root .chip{color:light-dark(#fff,#0e1a33)}
@@ -98,7 +106,7 @@ footer summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
       <h1>História da Arte</h1>
       <p>Revisão do curso da Bruna Sahão, da Pré-história a Roma. Para cada período: o que acontecia, como era a arte e por quê, e as obras para lembrar.</p>
       <p class="meta">Anotações das aulas, completadas com <i>A História da Arte</i>, de E. H. Gombrich (LTC). <a href="../" style="color:#1b1512;font-weight:700">← Meus estudos</a></p>
-      <div class="prog"><span>Mód. 2 · Pré-história e Egito</span><span>Mód. 3 · Grécia</span><span>Mód. 4 · Etruscos e Roma (em andamento)</span><span class="off">Mód. 5 a 19 · a seguir</span></div>
+      <div class="prog"><span>Mód. 2 · Pré-história e Egito</span><span>Mód. 3 · Grécia</span><span>Mód. 4 · Etruscos e Roma</span><span class="off">Mód. 5 a 19 · a seguir</span></div>
     </div>
     <div class="collage" aria-hidden="true">
       <img src="img/nebamun.jpg" alt="">
@@ -109,7 +117,7 @@ footer summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 </header>
 
 <nav class="scroll" aria-label="Seções">
-  <a href="#mapa">Mapa mental</a><a href="#modulo-2">2 · Pré-história e Egito</a><a href="#modulo-3">3 · Grécia</a><a href="#modulo-4">4 · Etruscos e Roma</a><a href="#a-seguir">A seguir</a><a href="#duvidas">Dúvidas</a>
+  <a class="home" href="../">⌂ Início</a><a href="#mapa">Mapa mental</a><a href="#modulo-2">2 · Pré-história e Egito</a><a href="#modulo-3">3 · Grécia</a><a href="#modulo-4">4 · Etruscos e Roma</a><a href="#a-seguir">A seguir</a><a href="#duvidas">Dúvidas</a>
 </nav>
 
 <section class="band map" id="mapa">
@@ -262,7 +270,7 @@ const mods=[
    ['laocoonte','Laocoonte e seus filhos','original de c. 150 a.C.','Provável cópia em mármore, do séc. I a.C., de um original em bronze. Vaticano. O sacerdote que avisa Troia para não aceitar o cavalo; Atena manda duas serpentes (Eneida, de Virgílio). Precisão anatômica.'],
    ['torso','Torso do Belvedere, de Apolônio de Atenas','séc. I a.C.','Mármore. Talvez seja uma cópia, e não se sabe quem representa. Michelangelo o copiou num dos ignudi da Capela Sistina.']]}
  ]},
-{id:'modulo-4',n:'Módulo 4',t:'Etruscos e Roma',lead:'O módulo ainda está em andamento (50%). Por enquanto: os etruscos e o começo de Roma.',
+{id:'modulo-4',n:'Módulo 4',t:'Etruscos e Roma',lead:'Módulo concluído: os etruscos e a primeira parte de Roma (fase do Império).',
  periods:[
  {t:'Etruscos',when:'750 a 500 a.C.',
   pano:['A Etrúria era uma região da Itália: uma "cultura pré-italiana".','Língua sem raiz indo-europeia.','Viviam em pequenas vilas de cabanas e adoravam vários deuses.','A Necrópole de Monterozzi, em Tarquinia, tem tumbas com afrescos por dentro.'],
@@ -280,18 +288,28 @@ const mods=[
   extra:'Na lista da aula também: Cena de banquete (473 a.C., Tumba dos Leopardos: simpósio, só beber, com ovos, salames e atum), o Sarcófago "do obeso" (começo do séc. III a.C.), cerâmica com a incisão "Eu sou de Ramutha Kansinai" (630 a 590 a.C.), o Retrato de Larthia Seianti (terracota policromada, 150 a 130 a.C.) e a Mater Matuta (450 a.C., terracota).'},
  {t:'Roma Antiga',when:'séc. I a.C. a V d.C. (fase do Império)',
   pano:[
-   '168 a.C.: começa a conquista da Grécia. Os romanos incorporam parte da cultura grega, além dos saques.',
+   'Monarquia → República → Império.',
+   'Fundação: 753 a.C. Roma teve 2 reis etruscos.',
+   'Parte 2: Roma Antiga (I a.C. a V d.C.), fase do Império.',
+   '168 a.C.: começa a conquista da Grécia. Os romanos incorporam parte da cultura grega, além dos saques, e copiam bastante a arte grega.',
    'Começam a fazer réplicas e a colecionar por conta própria. Chamam os gregos de "clássicos".',
-   'De 27 a.C. a 14 d.C.: Caio Otávio, ou Otaviano, o Augusto, sobrinho-neto de Júlio César.'+D,
+   'De 27 a.C. até 19 d.C. (nas fontes: 14 d.C., quando morreu): Caio Otávio, ou Otaviano (Augusto), sobrinho-neto de Júlio César.'+D,
    'A maioria dos artistas em Roma era grega.'+G],
   car:[
    ['Grandes retratistas.','Mostram as particularidades de cada rosto, e não a idealização de uma beleza. Querem congelar e "divinizar" os antepassados.'],
+   ['O traço do retrato veio dos etruscos.','Tiravam o molde do rosto do defunto.'],
+   ['Ideia de pacificação.','A Ara Pacis comemora a pacificação feita por Augusto. Ali começam algumas particularidades romanas.'],
+   ['Colunas decorativas.','As colunas passam a ser decorativas (ex.: Maison Carrée).'],
+   ['Teatro.','"Teatro" significa local onde se vê. Começa na Grécia, 550 a.C., dedicado aos deuses (começou com Dionísio), para educar para a cidadania, usando as próprias encostas naturais. Em Roma seria entretenimento, e é feito como uma construção (não na natureza): os romanos foram bons engenheiros.'],
+   ['Coliseu.','Ordem de eventos. Espetacularização da morte para não deixar as pessoas pensarem (pão e circo para a massa). Colunas dóricas, jônicas e coríntias: as 3 ordens juntas.'],
+   ['Nenhum cristão foi executado no Coliseu.','Eram executados no circo privado de Nero (corridas de carroça'+D+'), onde hoje é o Vaticano.'],
    ['Por que tão realistas.'+G,'Nos funerais, levavam-se imagens de cera dos antepassados: o retrato guardava a alma, como no Egito. Mesmo solenes, os retratos romanos não lisonjeiam: o imperador Vespasiano parece um banqueiro próspero.'],
    ['Arte a serviço do poder.','A estátua do imperador mostra poder político e militar. A Coluna de Trajano conta as campanhas militares como uma reportagem de guerra.'+G],
    ['Engenharia e o arco.'+G,'Estradas, aquedutos, abóbadas e o Panteão. No Coliseu, a estrutura é romana (os arcos) e a fachada usa as três ordens gregas como enfeite.']],
   obras:[
    ['barberini','Patrício com os bustos dos antepassados (Togado Barberini)','fim do séc. I a.C.','O costume de guardar e carregar o rosto dos mortos. Na aula, o exemplo foi o Busto de Pater Familias (c. 50 a.C.).'],
-   ['augusto','Augusto de Prima Porta','séc. I d.C.','Mármore. A pose lembra o Doríforo de Policleto: figura serena, com poder político e militar.']]}
+   ['augusto','Augusto de Prima Porta','séc. I d.C.','Mármore. Parece o Doríforo feito por Policleto: figura serena, poder político e militar. Imagem ideologizada, racionalidade.']],
+  extra:'Na aula também: Ara Pacis (comemora a pacificação feita por Augusto), a Maison Carrée (colunas decorativas) e o Coliseu. As fotos entram quando você liberar o download.'}
  ]}
 ];
 
@@ -306,7 +324,7 @@ document.getElementById('mods').innerHTML=mods.map(m=>`<section class="band mod"
  </article>`).join('')}
 </div></section>`).join('');
 
-const course=[['Comece por aqui!','done'],['Introdução · Arte na Pré-história e Antigo Egito','done'],['Arte Clássica · Arte Grega','done'],['Arte Clássica · Arte Etrusca e Arte Romana','now'],['Arte Clássica · Arte Romana e Arte Paleocristã'],['Arte Medieval · As iluminuras. Arte Carolíngia'],['Arte Medieval · Arte Bizantina'],['Arte Medieval · Românico na Europa'],['Arte Medieval · Gótico na Europa'],['Aulão extra da Arte Medieval'],['Arte Moderna · Renascimento na Itália'],['Arte Moderna · Renascimento italiano e flamengo'],['Arte Moderna · Leonardo da Vinci. Michelangelo…'],['Arte Moderna · Barroco na Europa'],['Aulões extras da Arte Moderna'],['Arte Contemporânea · Neoclássico…'],['Arte Contemporânea · Romântico. Realismo…'],['Arte Contemporânea · Van Gogh. Gauguin…'],['Arte Contemporânea · As Vanguardas do séc. XX']];
+const course=[['Comece por aqui!','done'],['Introdução · Arte na Pré-história e Antigo Egito','done'],['Arte Clássica · Arte Grega','done'],['Arte Clássica · Arte Etrusca e Arte Romana','done'],['Arte Clássica · Arte Romana e Arte Paleocristã'],['Arte Medieval · As iluminuras. Arte Carolíngia'],['Arte Medieval · Arte Bizantina'],['Arte Medieval · Românico na Europa'],['Arte Medieval · Gótico na Europa'],['Aulão extra da Arte Medieval'],['Arte Moderna · Renascimento na Itália'],['Arte Moderna · Renascimento italiano e flamengo'],['Arte Moderna · Leonardo da Vinci. Michelangelo…'],['Arte Moderna · Barroco na Europa'],['Aulões extras da Arte Moderna'],['Arte Contemporânea · Neoclássico…'],['Arte Contemporânea · Romântico. Realismo…'],['Arte Contemporânea · Van Gogh. Gauguin…'],['Arte Contemporânea · As Vanguardas do séc. XX']];
 document.getElementById('next').innerHTML=course.map((c,i)=>{const h=[2,3,4].includes(i+1)?`<a href="#modulo-${i+1}">${c[0]}</a>`:c[0];return `<div class="${c[1]||''}"><span>${i+1}</span>${h}${c[1]==='now'?' · em andamento':''}</div>`}).join('');
 
 const doubts=[
@@ -316,12 +334,19 @@ const doubts=[
  'Ficha 5, Grécia: o vaso de 750 a.C. foi lido como "Dípilo".',
  'Ficha 6, Clássico: no fim, uma obra com "naturalismo idealizado" e "cópias romanas costumam..." ficaram de fora.',
  'Módulo 4, ficha 1: as datas das Tumbas das Leoas e do Triclínio (li 480 a 460 a.C.; os museus costumam dar c. 520 a.C. para a das Leoas) e a da Loba Capitolina.',
- 'Módulo 4, ficha 2: Augusto anotado "até 19 d.C."? Ele governou até morrer, em 14 d.C.'];
+ 'Módulo 4, ficha 2: Augusto anotado "até 19 d.C."? Ele governou até morrer, em 14 d.C.',
+ 'Módulo 4, ficha 2: Nero, "corridas de ___": li "carroça" (as fontes falam em corridas de bigas).'];
 document.getElementById('doubts').innerHTML=doubts.map(li).join('');
 
 const cred={altamira:"Altamira, bison.jpg",lascaux:"Lascaux painting.jpg",willendorf:"Venus von Willendorf 01.jpg",stonehenge:"Summer Solstice Sunrise over Stonehenge 2005.jpg",narmer:"Kairo Museum Narmer-Palette Replik 02.jpg",djoser:"Pyramid of Djoser 2010.jpg",giza:"Great Sphinx of Giza (أبو الهول).jpg",rahotep:"Ägyptisches Museum Kairo 2016-03-29 Rahotep Nofret 01.jpg",nebamun:"Tomb of Nebamun.jpg",akhenaten:"Akhenaten, Nefertiti and their children.jpg",nefertiti:"Nofretete Neues Museum.jpg",roseta:"Rosetta Stone, British Museum.jpg",dipylon:"NAMA Atticc grave-amphora by Dipylon Painter.JPG",exekias:"Achilles and Ajax playing dice, detail, Attic black-figured amphora, signed by Exekias as both painter and potter, 540-530 BC, inv. 16757 - Museo Gregoriano Etrusco - Vatican Museums - DSC01051 (cropped).jpg",euthymides:"Arming warrior Staatliche Antikensammlungen 2308.jpg",kleobis:"Kleobis and Biton statue.jpg",rampin:"Rampin rider New Acropolis Museum.jpg",kritios:"ACMA 698 Kritios boy 4.JPG",discobolo:"Discobolus in National Roman Museum Palazzo Massimo alle Terme.JPG",doriforo:"Doryphoros from Pompeii (Naples).jpg",partenon:"Parthenon from west.jpg",erecteion:"Porch of the Caryatids, Erechtheion, Acropolis of Athens, From Southeast.jpg",hermes:"Hermes and the infant Dionysus by Praxiteles.jpg",samotracia:"Winged Victory of Samothrace (1).jpg",laocoonte:"Laocoön and his sons group.jpg",torso:"Belvedere Torso Musei Vaticani (cropped).jpg",veio:"Apollo di Veio - Museo di Villa Giulia 1.jpg",sarcofago:"Sarcophagus of the Spouses from Villa Giulia in Rome.jpg",leoas:"Tomba delle leonesse, 520 ac ca., 07.jpg",loba:"The Capitoline Wolf, Musei Capitolini, Rome (13840968834).jpg",quimera:"The Chimera of Arezzo, 400 BC, 224249.jpg",augusto:"Augustus of Prima Porta (inv. 2290).jpg",barberini:"Togato Barberini.jpg"};
 document.getElementById('cred').innerHTML=Object.values(cred).map(f=>`<li><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.replace(/ /g,'_'))}">${esc(f)}</a></li>`).join('');
 }
+</script>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Obra ampliada"><button type="button" aria-label="Fechar">✕ Fechar</button><img alt=""><p></p></div>
+<script>
+{const lb=document.getElementById('lb'),im=lb.querySelector('img'),cap=lb.querySelector('p');
+document.addEventListener('click',e=>{const t=e.target.closest('.gal img');if(!t)return;im.src=t.src;im.alt=t.alt;const f=t.closest('figure').querySelector('figcaption b');cap.textContent=f?f.textContent:t.alt;lb.classList.add('on');lb.querySelector('button').focus()});
+const close=()=>lb.classList.remove('on');lb.addEventListener('click',close);document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});}
 </script>
 </body>
 </html>

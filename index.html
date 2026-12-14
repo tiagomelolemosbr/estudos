@@ -48,15 +48,14 @@ footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
     <h1>Meus estudos</h1>
     <p>Todas as revisões, slides e anotações num lugar só, separados por área.</p>
     <nav class="shelf" id="shelf" aria-label="Áreas"></nav>
-    <div class="tools"><label for="q">Buscar</label><input id="q" type="search" placeholder="Aristóteles, Egito, Latim…" autocomplete="off"></div>
+    <div class="tools"><label for="q">Buscar</label><input id="q" type="search" placeholder="Aristóteles, Egito, Roma…" autocomplete="off"></div>
   </div>
 </header>
 <main class="band" style="padding-top:8px"><div class="wrap" id="groups"></div></main>
-<footer class="band"><div class="wrap">As revisões abrem aqui no site. Pastas e docs abrem no Google Drive, com as permissões de lá; Latim e Semana de Estudos são apps que abrem no Claude.</div></footer>
+<footer class="band"><div class="wrap">Tudo abre aqui no site.</div></footer>
 
 <script>
 {
-const A='https://claude.ai/artifact/', F='https://drive.google.com/drive/folders/';
 const groups=[
  {t:'Estudos culturais',d:'Filosofia, antropologia, artes e literatura.',areas:[
   {id:'filosofia',t:'Filosofia',c:'#1f4fa0',items:[
@@ -64,28 +63,19 @@ const groups=[
     ['A Política · slides da aula','Anotações completas e mapa mental de ramos','filosofia/politica/aula/'],
     ['A jornada dos escritos de Aristóteles','De Cálcis a São Tomás, em oito paradas','filosofia/jornada/',1]]},
   {id:'antropologia',t:'Antropologia',c:'#5f6f2e',items:[
-    ['Livros de antropologia e filosofia','Pasta de anotações no Drive',F+'1-sZthTJozl2nJs6gFCVYl9yEKw8-AmsG']]},
+    ['A Personalidade Humana em Três Pessoas','Diego Reis · personagem, crítico e roteirista','antropologia/personalidade/',1],
+    ['Mapa do Mundo Pessoal','Julián Marías · capítulo 9','antropologia/mapa-pessoal/',1]]},
   {id:'artes',t:'Artes',c:'#c4572b',items:[
     ['História da Arte','Curso Bruna Sahão + Gombrich · módulos 2 a 4','arte/',1]]},
   {id:'literatura',t:'Literatura',c:'#a07a1c',items:[
-    ['Memórias do Subsolo','Dostoiévski · anotações no Drive',F+'1NCsrf6948GfJMM9dGPA-5R6eg51rNF5w'],
-    ['A Morte de Ivan Ilitch','Tolstói · pasta no Drive',F+'1nD7fWji4o1icHOlfzOmY4Z64d0_HG1NW']]}]},
+    ['Memórias do Subsolo','Dostoiévski · anotações da parte 1','literatura/memorias/',1]]}]},
  {t:'Religião',areas:[
   {id:'religiao',t:'Catecismo',c:'#8e2c2c',items:[
     ['Catecismo · Diego Reis','Revisão das aulas 1 a 3','religiao/catecismo/',1]]}]},
- {t:'Psicologia e formação',areas:[
+ {t:'Psicologia',areas:[
   {id:'psicologia',t:'Psicologia',c:'#3f6482',items:[
     ['Depressão é descompressão','Diego Reis · revisão','psicologia/depressao/',1],
-    ['TOC e Procrastinação','Diego Reis · revisão da aula 69','psicologia/toc/',1]]}]},
- {t:'Línguas e escrita',areas:[
-  {id:'linguas',t:'Línguas',c:'#6d4f86',items:[
-    ['Latim até o Natal','Plano de estudo · abre no Claude',A+'HPcnckRjjnYYKA9yJNqMj2']]},
-  {id:'comunicacao',t:'Comunicação',c:'#2f6f68',items:[
-    ['Matriz curricular de Comunicação','Página','comunicacao/matriz/']]}]},
- {t:'Organização',areas:[
-  {id:'rotina',t:'Rotina de estudos',c:'#5a4a40',items:[
-    ['Semana de Estudos','Agenda · abre no Claude, só para você',A+'Et4uuVBKxkFpEPaZC6aTq7'],
-    ['Formação Humana e Cultural','Pasta-mãe no Drive',F+'1-gMDDpiCC3FwdUlaPleEAL1tXlq92lzc']]}]}
+    ['TOC e Procrastinação','Diego Reis · revisão da aula 69','psicologia/toc/',1]]}]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const all=groups.flatMap(g=>g.areas);
