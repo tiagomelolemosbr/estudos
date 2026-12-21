@@ -56,16 +56,18 @@
   // ---- salvar
   $('salvar').addEventListener('click', async () => {
     const texto = $('texto').value.trim(); const titulo = $('titulo').value.trim();
-    if (!texto && !anexos.length) { aviso('Escreva algo ou anexe um arquivo primeiro.'); return; }
+    const links = $('links').value.split(/\s+/).map((x) => x.trim()).filter((x) => /^https?:\/\//i.test(x));
+    if ($('links').value.trim() && !links.length) { aviso('Os links precisam começar com http:// ou https://.'); return; }
+    if (!texto && !anexos.length && !links.length) { aviso('Escreva algo ou anexe um arquivo primeiro.'); return; }
     $('salvar').disabled = true; aviso('Salvando…');
     try {
-      const it = await post('/api/items', { titulo, texto });
+      const it = await post('/api/items', { titulo, texto, links });
       for (const f of anexos) {
         await api(`/api/items/${it.id}/file?name=${encodeURIComponent(f.name)}`, { method: 'POST', headers: { 'Content-Type': 'application/octet-stream' }, body: f });
       }
       const auto = $('auto').checked;
       if (auto) await post(`/api/items/${it.id}/processar`);
-      $('texto').value = ''; $('titulo').value = ''; anexos.length = 0; pintaAnexos();
+      $('texto').value = ''; $('titulo').value = ''; $('links').value = ''; anexos.length = 0; pintaAnexos();
       aviso(auto ? 'Salvo. O Claude está organizando.' : 'Salvo na caixa.');
       carregar();
     } catch (e) { aviso('Não salvou: ' + e.message + ' O que você escreveu continua aqui.'); }
@@ -90,6 +92,7 @@
       h('small', { class: 'soft' }, new Date(it.criado).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })),
       ['pronto', 'publicado'].includes(it.status) ? h('p', {}, it.resumo || '', ' ', it.pagina ? h('a', { href: '../' + it.pagina.replace(/^\/+/, '') }, 'Abrir a página') : null) : null,
       ['pronto', 'publicado'].includes(it.status) && (it.conferir || []).length ? h('p', { class: 'soft' }, 'Para conferir: ', it.conferir.join('; ')) : null,
+      (it.links || []).length ? h('p', { class: 'soft' }, 'Links: ', ...it.links.flatMap((u, i) => [i ? ' · ' : '', h('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 40))])) : null,
       it.status === 'pergunta' ? h('div', {}, h('p', {}, it.pergunta), resp, h('button', { type: 'button', class: 'sec', onclick: () => acao(it.id, 'processar', { resposta: resp.value }) }, 'Responder')) : null,
       it.status === 'erro' ? h('p', { class: 'erro' }, it.erro || 'Algo deu errado.') : null,
       ['novo', 'erro'].includes(it.status) ? h('div', { class: 'row' },
