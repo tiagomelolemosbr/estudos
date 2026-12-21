@@ -73,28 +73,37 @@
   });
 
   // ---- caixa
-  const ROT = { novo: 'novo', fila: 'na fila', processando: 'organizando…', pergunta: 'precisa de você', pronto: 'pronto', erro: 'erro' };
+  const ROT = { novo: 'novo', fila: 'na fila', processando: 'organizando…', pergunta: 'precisa de você', pronto: 'pronto · não publicado', publicado: 'publicado', erro: 'erro' };
   let timer = null;
   const acao = (iid, a, corpo) => post(`/api/items/${iid}/${a}`, corpo).then(carregar).catch((e) => aviso(e.message));
+
+  const AVISO = {
+    pronto: 'Descartar este item? A página criada por ele será desfeita e não vai para o site.',
+    publicado: 'Este item já está no site. Descartar desfaz a página, e ela sai do site na próxima vez que você publicar. Continuar?',
+  };
+  const descartar = (it) => h('button', { type: 'button', class: 'link', onclick: () => { if (confirm(AVISO[it.status] || 'Descartar este item? Ele vai para a lixeira.')) acao(it.id, 'descartar'); } }, 'Descartar');
 
   const card = (it) => {
     const resp = h('input', { type: 'text', 'aria-label': 'Sua resposta', placeholder: 'Sua resposta' });
     return h('li', { class: 'it ' + it.status },
       h('div', { class: 'topo' }, h('strong', {}, it.titulo || (it.texto || '').slice(0, 60) || 'Sem título'), h('span', { class: 'chip' }, ROT[it.status] || it.status)),
       h('small', { class: 'soft' }, new Date(it.criado).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })),
-      it.status === 'pronto' ? h('p', {}, it.resumo || '', ' ', it.pagina ? h('a', { href: '../' + it.pagina.replace(/^\/+/, '') }, 'Abrir a página') : null) : null,
-      it.status === 'pronto' && (it.conferir || []).length ? h('p', { class: 'soft' }, 'Para conferir: ', it.conferir.join('; ')) : null,
+      ['pronto', 'publicado'].includes(it.status) ? h('p', {}, it.resumo || '', ' ', it.pagina ? h('a', { href: '../' + it.pagina.replace(/^\/+/, '') }, 'Abrir a página') : null) : null,
+      ['pronto', 'publicado'].includes(it.status) && (it.conferir || []).length ? h('p', { class: 'soft' }, 'Para conferir: ', it.conferir.join('; ')) : null,
       it.status === 'pergunta' ? h('div', {}, h('p', {}, it.pergunta), resp, h('button', { type: 'button', class: 'sec', onclick: () => acao(it.id, 'processar', { resposta: resp.value }) }, 'Responder')) : null,
       it.status === 'erro' ? h('p', { class: 'erro' }, it.erro || 'Algo deu errado.') : null,
       ['novo', 'erro'].includes(it.status) ? h('div', { class: 'row' },
         h('button', { type: 'button', class: 'sec', onclick: () => acao(it.id, 'processar') }, 'Organizar'),
-        h('button', { type: 'button', class: 'link', onclick: () => { if (confirm('Descartar este item? Ele vai para a lixeira.')) acao(it.id, 'descartar'); } }, 'Descartar')) : null);
+        descartar(it)) : null,
+      ['pronto', 'publicado', 'pergunta'].includes(it.status) ? h('div', { class: 'row' }, descartar(it)) : null);
   };
 
   async function carregar() {
     clearTimeout(timer);
     try {
       const itens = await api('/api/items');
+      const n = itens.filter((i) => i.status === 'pronto').length;
+      $('publicar').textContent = n ? `Publicar no site (${n})` : 'Publicar no site';
       $('caixa').replaceChildren(...(itens.length ? itens.map(card) : [h('li', { class: 'soft' }, 'Nada na caixa ainda.')]));
       if (itens.some((i) => ['fila', 'processando'].includes(i.status))) timer = setTimeout(carregar, 4000);
     } catch (e) { /* sessão expirada já redireciona */ }
@@ -102,7 +111,7 @@
 
   $('publicar').addEventListener('click', async () => {
     const m = $('pub-msg'); m.hidden = false; m.textContent = 'Publicando…'; $('publicar').disabled = true;
-    try { m.textContent = (await post('/api/publicar')).mensagem; } catch (e) { m.textContent = e.message; }
+    try { m.textContent = (await post('/api/publicar')).mensagem; carregar(); } catch (e) { m.textContent = e.message; }
     $('publicar').disabled = false;
   });
   $('sair').addEventListener('click', async () => { await post('/logout').catch(() => {}); location.href = '/login'; });
