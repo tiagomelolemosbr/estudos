@@ -1,0 +1,47 @@
+/* Aba "Anotar" · mesmo visual do índice (Marcellus + Figtree, cabeçalho escuro, terracota). */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16110e);--ink:light-dark(#1b1512,#f3ece6);--soft:light-dark(#5d5049,#bcaea4);--line:light-dark(#e8ddd5,#3a2e27);--card:light-dark(#fff,#1f1814);--acc:#c4572b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(40px,6vw,64px)}
+h2{font-size:clamp(26px,3.4vw,38px)}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+header{background:#1b1512;color:#f3ece6}
+header p{font-size:18px;max-width:36em;color:#d9ccc2;margin:12px 0 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:24px}
+.tabs a,.tabs .sair{font:600 16px Figtree,sans-serif;color:#f3ece6;text-decoration:none;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center;border-radius:99px;border:1px solid #5b4434;background:transparent;cursor:pointer}
+.tabs a[aria-current=page]{background:var(--acc);border-color:var(--acc);color:#fff}
+.tabs a:hover,.tabs .sair:hover{background:#2a201b}
+.tabs a[aria-current=page]:hover{background:var(--acc)}
+.tabs .sair{margin-left:auto;font-weight:400;border-color:transparent;text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,.btn:focus-within{outline:3px solid var(--acc);outline-offset:2px}
+.grade{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+@media(max-width:860px){.grade{grid-template-columns:1fr}}
+.painel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:clamp(16px,2.4vw,28px)}
+.painel h2{margin-bottom:6px}
+label{display:block;margin:16px 0 6px;font-weight:600}
+.soft{color:var(--soft);font-weight:400}
+input[type=text],textarea{width:100%;font:inherit;padding:12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{resize:vertical;min-height:180px}
+button,.btn{font:inherit;min-height:48px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;margin:0}
+button:hover,.btn:hover{border-color:var(--soft)}
+button.prim{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700;width:100%;margin-top:16px}
+button.link{min-height:44px;border:0;background:none;color:inherit;text-decoration:underline;padding:0 8px}
+button:disabled{opacity:.6;cursor:default}
+.row{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.row>*{flex:1 1 140px}
+.check{display:flex;gap:10px;align-items:center;font-weight:400;margin-top:16px}
+.check input{width:22px;height:22px;accent-color:var(--acc)}
+.anexos{list-style:none;padding:0;margin:8px 0;font-size:15px}
+.titulo-linha{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.caixa{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:12px}
+.it{border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--bg)}
+.it .topo{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.chip{font-size:13px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.it.pronto .chip{border-color:#3d7a4a;color:light-dark(#2f6a3c,#8fd09c)}
+.it.erro .chip,.erro{color:light-dark(#b3261e,#ff9d94)}
+.it.pergunta .chip{border-color:var(--acc);color:var(--acc)}
+.it p{margin:8px 0}
+.it input[type=text]{margin:6px 0 8px}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}

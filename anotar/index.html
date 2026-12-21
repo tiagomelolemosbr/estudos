@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1b1512">
+<title>Anotar · Meus estudos</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="anotar.css">
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <h1>Meus estudos</h1>
+    <p>Anote, dite ou fotografe. O Claude descobre a área e monta a página.</p>
+    <nav class="tabs" aria-label="Seções">
+      <a href="../">Estudos</a>
+      <a href="./" aria-current="page">Anotar</a>
+      <button id="sair" type="button" class="sair">Sair</button>
+    </nav>
+  </div>
+</header>
+
+<main class="band" id="conteudo">
+  <div class="wrap grade">
+    <section aria-labelledby="t-cap" class="painel">
+      <h2 id="t-cap">Anotar</h2>
+      <label for="titulo">Do que se trata <span class="soft">(opcional; o Claude descobre)</span></label>
+      <input id="titulo" type="text" maxlength="200" placeholder="ex.: Aula 70 do Diego Reis">
+
+      <label for="texto">Anotação</label>
+      <textarea id="texto" rows="10" placeholder="Escreva, dite ou cole aqui…"></textarea>
+
+      <div class="row">
+        <button id="ditar" type="button" class="sec" aria-pressed="false">🎤 Ditar</button>
+        <button id="hora" type="button" class="sec">🕒 Marcar hora</button>
+      </div>
+      <div class="row">
+        <label class="btn sec">📷 Foto<input id="foto" type="file" accept="image/*" capture="environment" hidden></label>
+        <label class="btn sec">📎 Arquivo<input id="arq" type="file" multiple accept="image/*,application/pdf,.txt,.md,.docx,.pptx" hidden></label>
+      </div>
+      <ul id="anexos" class="anexos" aria-label="Anexos"></ul>
+
+      <label class="check"><input id="auto" type="checkbox" checked> Organizar assim que salvar</label>
+      <button id="salvar" type="button" class="prim">Salvar na caixa</button>
+      <p id="aviso" role="status" class="soft" hidden></p>
+    </section>
+
+    <section aria-labelledby="t-cx" class="painel">
+      <div class="titulo-linha">
+        <h2 id="t-cx">Caixa</h2>
+        <button id="publicar" type="button" class="sec">Publicar no site</button>
+      </div>
+      <p id="pub-msg" role="status" class="soft" hidden></p>
+      <ul id="caixa" class="caixa"></ul>
+    </section>
+  </div>
+</main>
+
+<main class="band" id="fora" hidden>
+  <div class="wrap">
+    <h2>Esta aba só funciona no endereço privado</h2>
+    <p>Aqui, na versão pública do site, não há onde guardar anotações. Abra o endereço privado (com senha) para anotar.</p>
+    <p><a href="../">← Voltar aos estudos</a></p>
+  </div>
+</main>
+
+<footer class="band"><div class="wrap">O que você anota fica guardado só com você. Só vai para o site o que você mandar publicar.</div></footer>
+<script src="anotar.js"></script>
+</body>
+</html>
